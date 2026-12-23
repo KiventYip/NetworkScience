@@ -232,6 +232,25 @@ function renderFig2(data) {
     }
   }
 
+  // Highlight #1 Structural Hole Opportunity (SHO_ij) with a dashed crimson/amber opportunity arc
+  const topHole = (data.structuralHoles || [])[0];
+  if (topHole) {
+    const h1 = pos.get(topHole.source);
+    const h2 = pos.get(topHole.target);
+    if (h1 && h2) {
+      const mx = (h1.x + h2.x) / 2;
+      const my = (h1.y + h2.y) / 2;
+      const dx = mx - cx, dy = my - cy;
+      const ctrlX = mx + dx * 0.28;
+      const ctrlY = my + dy * 0.28;
+      parts.push(`<path d="M ${h1.x.toFixed(1)} ${h1.y.toFixed(1)} Q ${ctrlX.toFixed(1)} ${ctrlY.toFixed(1)} ${h2.x.toFixed(1)} ${h2.y.toFixed(1)}" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="6,4" stroke-opacity="0.9"/>`);
+      const lxPos = 0.25 * h1.x + 0.5 * ctrlX + 0.25 * h2.x;
+      const lyPos = 0.25 * h1.y + 0.5 * ctrlY + 0.25 * h2.y;
+      parts.push(`<rect x="${(lxPos - 58).toFixed(1)}" y="${(lyPos - 12).toFixed(1)}" width="116" height="22" rx="11" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>`);
+      parts.push(`<text x="${lxPos.toFixed(1)}" y="${(lyPos + 3).toFixed(1)}" text-anchor="middle" font-family="${FONT}" font-size="10.5" font-weight="800" fill="#b91c1c">#1 结构洞 SHO=${topHole.shoScore}</text>`);
+    }
+  }
+
   // Draw the 6 Paradigm nodes
   for (const [id, { x, y, ang, isCenter, sc }] of pos.entries()) {
     const r = isCenter ? 54 : Math.max(30, Math.min(44, 22 + Math.sqrt(sc.memberCount) * 1.45));
@@ -252,8 +271,11 @@ function renderFig2(data) {
     }
   }
 
-  parts.push(`<rect x="${lx + 22}" y="${ly + lh - 54}" width="${lw - 44}" height="38" rx="8" fill="#ecfdf5"/>`);
-  parts.push(`<text x="${lx + 36}" y="${ly + lh - 31}" font-family="${FONT}" font-size="11.2" fill="#065f46"><tspan font-weight="700">核心拓扑洞察：</tspan>BMG 成分制备是全网母核（辐射力学 239、物理 194、GFA 171、AI4Sci 101、高熵 51）；高熵与 AI4Sci 尚未直接互通。</text>`);
+  const holeText = topHole
+    ? `算法自动标定 #1 结构洞：${topHole.pair}（SHO=${topHole.shoScore}，合作边 ${topHole.socialEdges}，PCI=${topHole.pciScore}）。`
+    : '高熵与 AI4Sci 尚未直接互通。';
+  parts.push(`<rect x="${lx + 22}" y="${ly + lh - 54}" width="${lw - 44}" height="38" rx="8" fill="#fef2f2" stroke="#fecaca"/>`);
+  parts.push(`<text x="${lx + 36}" y="${ly + lh - 31}" font-family="${FONT}" font-size="11.2" fill="#991b1b"><tspan font-weight="700">核心拓扑与结构洞洞察：</tspan>BMG 制备为母核；${esc(holeText)}</text>`);
 
   // Top-Right Panel: 6×6 Inter-Paradigm Collaboration Matrix
   const rx = 826, ry = 104, rw = 546, rh1 = 354;

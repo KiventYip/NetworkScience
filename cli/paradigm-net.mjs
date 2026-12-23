@@ -326,9 +326,12 @@ function cmdAnalyze(cfg, flags) {
     };
   });
 
-  // Innovative Metric: Structural Hole Opportunity Score (SHO_ij) & Paradigm Coupling Authenticity (PCA_ij)
+  // Innovative Metrics:
+  // 1) Paradigm Coupling Index (PCI_ij) = S_ij / (1 + C_ij) — distinguishes true cross-team fusion from keyword-only overlap
+  // 2) Structural Hole Opportunity Score (SHO_ij) = (sqrt(M_i * M_j) * sqrt(F_i * F_j)) / (1 + log2(1 + S_ij + 2 * C_ij))
   const scMap = new Map(schools.map(s => [s.id, s]));
   const structuralHoles = [];
+  const pciMatrix = Object.fromEntries(schoolIds.map(s1 => [s1, Object.fromEntries(schoolIds.map(s2 => [s2, 0]))]));
   const interSchoolLinks = [];
   for (let i = 0; i < schoolIds.length; i++) {
     for (let j = i + 1; j < schoolIds.length; j++) {
@@ -341,16 +344,26 @@ function cmdAnalyze(cfg, flags) {
       const M = Math.sqrt(Math.max(0.5, a.citationMomentum) * Math.max(0.5, b.citationMomentum));
       const F = Math.sqrt(Math.max(1, a.recentShare) * Math.max(1, b.recentShare)) / 100;
       const sho = (M * F * 100) / (1 + Math.log2(1 + Sij + 2 * Cij));
-      const pca = Sij / (1 + Cij);
+      const pci = Number((Sij / (1 + Cij)).toFixed(2));
+      pciMatrix[a.id][b.id] = pci;
+      pciMatrix[b.id][a.id] = pci;
+
+      let fusionType = '深度团队协同';
+      if (Sij <= 2 && Cij <= 5) fusionType = '前沿结构洞（尚未打通）';
+      else if (pci < 1.0 && Cij >= 5) fusionType = '偏概念共现（团队协同偏弱）';
+      else if (pci >= 2.0) fusionType = '强跨派团队协同';
+
       structuralHoles.push({
         pair: `${a.shortName} × ${b.shortName}`,
         source: a.id,
         target: b.id,
         shoScore: Number(sho.toFixed(2)),
+        pciScore: pci,
+        fusionType,
         socialEdges: Sij,
         paperCoOccur: Cij,
-        couplingAuthenticity: Number(pca.toFixed(2)),
         combinedMomentum: Number(M.toFixed(2)),
+        combinedFreshness: Number((F * 100).toFixed(1)),
       });
     }
   }
@@ -362,6 +375,14 @@ function cmdAnalyze(cfg, flags) {
     generatedAt: new Date().toISOString(),
     topic: cfg.topic,
     topicZh: cfg.topicZh || cfg.topic,
+    recentYearCutoff: cutoff,
+    algorithm: {
+      name: 'Dual-Layer Paradigm-Collaboration Coupling',
+      mentorshipWeight: 2,
+      coAuthorWeight: 1,
+      pciFormula: 'PCI_ij = S_ij / (1 + C_ij)',
+      shoFormula: 'SHO_ij = (sqrt(M_i * M_j) * sqrt(F_i * F_j)) / (1 + log2(1 + S_ij + 2 * C_ij))',
+    },
     network: {
       totalPapers: papers.length,
       totalNodes: net.nodes.length,
@@ -374,6 +395,7 @@ function cmdAnalyze(cfg, flags) {
     schools,
     schoolMatrix,
     coOccurMatrix,
+    pciMatrix,
     interSchoolLinks,
     structuralHoles,
     yearlySchoolPapers: Object.values(yearlySchoolPapers),
@@ -383,9 +405,9 @@ function cmdAnalyze(cfg, flags) {
   fs.writeFileSync(outPath, JSON.stringify(output, null, 2), 'utf8');
 
   console.log(`\n[paradigm-net:analyze] Topic: ${output.topicZh} | Q=${modularityQ} | Inter-Paradigm=${output.network.interSchoolEdgeRatio}%`);
-  console.log('[paradigm-net:analyze] Top 5 Structural Hole Opportunities (SHO Score):');
+  console.log('[paradigm-net:analyze] Top 5 Structural Hole Opportunities (SHO Score & PCI):');
   structuralHoles.slice(0, 5).forEach((h, i) => {
-    console.log(`  ${i + 1}. ${h.pair.padEnd(24)} | SHO=${String(h.shoScore).padStart(5)} | SocialEdges=${String(h.socialEdges).padStart(3)} | PaperCoOccur=${String(h.paperCoOccur).padStart(3)} | Momentum=${h.combinedMomentum}x`);
+    console.log(`  ${i + 1}. ${h.pair.padEnd(24)} | SHO=${String(h.shoScore).padStart(5)} | PCI=${String(h.pciScore).padStart(5)} | S=${String(h.socialEdges).padStart(3)} | C=${String(h.paperCoOccur).padStart(3)} | ${h.fusionType}`);
   });
 }
 

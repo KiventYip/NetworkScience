@@ -22,8 +22,8 @@ function main() {
     `| ${i + 1} | **${scName[l.source]} ↔ ${scName[l.target]}** | **${l.weight}** | ${l.fcWeight} |`
   ).join('\n');
 
-  const shoRows = (data.structuralHoles || []).slice(0, 5).map((h, i) =>
-    `| ${i + 1} | **${h.pair}** | **${h.shoScore.toFixed(2)}** | ${h.socialEdges} | ${h.paperCoOccur} | ${h.combinedMomentum}x | ${h.couplingAuthenticity} |`
+  const shoRows = (data.structuralHoles || []).slice(0, 6).map((h, i) =>
+    `| ${i + 1} | **${h.pair}** | **${h.shoScore.toFixed(2)}** | \`${(h.pciScore ?? h.couplingAuthenticity ?? 0).toFixed(2)}\` | ${h.socialEdges} | ${h.paperCoOccur} | ${h.combinedMomentum}x | ${h.fusionType || '—'} |`
   ).join('\n');
 
   const md = `# 金属玻璃领域六大研究学派洞察与网络说明（Scientific Paradigm Insights）
@@ -46,6 +46,24 @@ function main() {
 | 研究学派（科学范式） | 学者规模 | 涉及论文 | 论文交叉率 | 跨派合作度 | 中位年份 | 2018+ 占比 | 学派均 h-index | 近 5 年被引增速 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 ${schoolRows}
+
+---
+
+## 二、方法论：双层范式耦合网络算法架构
+
+相比传统 CiteSpace / VOSviewer 仅孤立构建单层关键词共现图或单层作者合作图，本流水线采用**双层范式-合作耦合网络架构（Dual-Layer Paradigm–Collaboration Coupling）**，包含三项核心算法原语：
+
+1. **师承有向加权范式归属（Mentorship-Weighted Paradigm Inheritance）**
+   - 在构建学者合作拓扑时，将有向 **“第一作者 → 通讯作者”** 师承边赋予 **$2\times$ 权重**，普通共同作者无向边赋予 **$1\times$ 权重**。
+   - **作用**：有效过滤非核心挂名与松散跨组协作带来的噪声，使青年一线作者沿真实师承脉络继承其课题组主攻范式，从而刻画出高信噪比的科学范式边界（全网模块度 \`Q = ${net.modularityQ}\`）。
+2. **概念层 × 社会层双层耦合与真伪融合指数（$\text{PCI}_{ij}$）**
+   - 对齐论文级主题共现矩阵 $C_{ij}$（概念层）与学者级跨范式合作矩阵 $S_{ij}$（社会层），定义范式耦合真实度指数：
+     $$\text{PCI}_{ij} = \frac{S_{ij}}{1 + C_{ij}}$$
+   - **作用**：区分 **“仅概念共现蹭热点”**（同一团队在单篇论文中同时贴两个标签，表现为 $C_{ij}$ 偏高但 $S_{ij}$ 偏低、$\text{PCI}_{ij} < 1$）与 **“跨学派团队实质协同”**（分属不同范式的团队真实联合署名，$\text{PCI}_{ij} \ge 2$）。
+3. **结构洞机会评分（Structural Hole Opportunity Score, $\text{SHO}_{ij}$）**
+   - 综合两个学派的近 5 年 OpenAlex 引文增速（$M_i, M_j$）、前沿年份（2018+）文献占比（$F_i, F_j$）以及现有社会/概念连接稀疏度（$S_{ij}, C_{ij}$）：
+     $$\text{SHO}_{ij} = \frac{\sqrt{M_i \cdot M_j} \cdot \sqrt{F_i \cdot F_j}}{1 + \log_2(1 + S_{ij} + 2 C_{ij})}$$
+   - **作用**：无需人工主观筛选，直接对所有跨学派组合量化打分，自动标定“**高增长、高前沿、但尚未打通**”的高价值科研结构洞。
 
 ---
 
@@ -76,12 +94,10 @@ ${schoolRows}
 | :---: | --- | :---: | :---: |
 ${bridgeRows}
 
-### 算法自动识别：Top 5 高价值结构洞机会（Structural Hole Opportunity, $\text{SHO}_{ij}$）
+### 算法自动识别：Top 6 结构洞机会与真伪融合判定（$\text{SHO}_{ij}$ & $\text{PCI}_{ij}$）
 
-> 计算公式：$\text{SHO}_{ij} = \frac{\sqrt{M_i \cdot M_j} \cdot \sqrt{F_i \cdot F_j}}{1 + \log_2(1 + S_{ij} + 2 C_{ij})}$，综合评估两个学派的增长动能（$M$）、前沿度（$F$）与现有社会/概念连接稀疏度（$S_{ij}, C_{ij}$）。
-
-| 排名 | 潜在跨范式交叉机会 | SHO 机会分 | 现有合作边 ($S_{ij}$) | 同篇共现 ($C_{ij}$) | 联合动能 ($M$) | 耦合真实度 (PCA) |
-| :---: | --- | :---: | :---: | :---: | :---: | :---: |
+| 排名 | 跨范式组合 | SHO 机会分 | PCI 真伪融合指数 | 社会合作边 ($S_{ij}$) | 概念共现 ($C_{ij}$) | 联合动能 ($M$) | 耦合形态判定 |
+| :---: | --- | :---: | :---: | :---: | :---: | :---: | --- |
 ${shoRows}
 
 ---

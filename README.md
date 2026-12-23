@@ -1,59 +1,85 @@
-# NetworkScience — Metallic Glass Research Schools & AI4Science Collaboration Network
+# NetworkScience — Dual-Layer Scientific Paradigm & Collaboration Network Insights
 
-An end-to-end, reproducible network science pipeline & interactive visualization for analyzing **Research Schools (研究学派)**, **Inter-School Knowledge Flow**, and **AI4Science Paradigm Evolution** in the Metallic Glass community, powered by **OpenAlex API** and **ECharts 5**.
+An end-to-end, reproducible network science **CLI (`paradigm-net`) & Antigravity Skill (`paradigm-network-insights`)** for mapping **Research Schools (科学范式学派)**, **Inter-Paradigm Collaboration Topology**, **Structural Hole Opportunities ($\text{SHO}_{ij}$)**, and **25-Year Paradigm Evolution**, powered by **OpenAlex API** and **ECharts 5**.
 
-## Core Research School Insights (3 Figures + Network Explanation)
+---
 
-Read the full quantitative report in [`docs/school_insights.md`](docs/school_insights.md) (focusing on the **6 Scientific Paradigm Schools**: Amorphous Physics & Relaxation, BMG Composition & Synthesis, High-Entropy Alloys & Multi-Principal-Element Glasses, Thermodynamics & GFA, Mechanics & Shear Bands, and AI4Science):
+## Methodological Innovations (Dual-Layer Paradigm–Collaboration Coupling)
 
-1. **Scientific Paradigm Landscape & Co-Occurrence Matrix** ([`fig1_school_landscape_structure.png`](docs/figures/fig1_school_landscape_structure.png)) — Quantifies 6×6 paper co-occurrence across the 6 scientific schools, highlighting High-Entropy Alloys (`avg h=82.0`, `#1`) and AI4Science (`80%` post-2018 papers).
-2. **Inter-Paradigm Super-Network & Knowledge Flow Corridors** ([`fig2_inter_school_network.png`](docs/figures/fig2_inter_school_network.png)) — Maps the hub-and-spoke collaboration network (`38.5%` cross-paradigm edges, `Modularity Q = 0.2787`), revealing BMG Synthesis as the central mother hub and the structural hole between High-Entropy Alloys and AI4Science.
-3. **3-Generation Paradigm Evolution (2000–2025)** ([`fig3_school_evolution_ai4sci.png`](docs/figures/fig3_school_evolution_ai4sci.png)) — Contrasts 2012–2024 OpenAlex citation trajectories, 5-year citation momentum (`AI4Science 3.90x`, `High-Entropy 2.26x`, classical paradigms `1.46–1.69x`), and the 25-year paradigm wave.
+Unlike conventional single-layer bibliometric tools (CiteSpace / VOSviewer), this framework couples the **Conceptual Layer** ($C_{ij}$, paper-level paradigm co-occurrence) with the **Social-Mentorship Layer** ($S_{ij}$, scholar-to-scholar collaboration):
 
-## Pipeline Architecture
+1. **Mentorship-Weighted Paradigm Inheritance ($2\times$ Directed FC + $1\times$ Co-Author)**:
+   - Assigns $2\times$ weight to directed `First Author → Corresponding Author` mentorship edges and $1\times$ to undirected co-authorship edges, filtering out peripheral/honorary co-authorship noise and preserving authentic paradigm boundaries (`Modularity Q = 0.2787`, `38.5%` cross-paradigm links).
+2. **Paradigm Coupling Index ($\text{PCI}_{ij}$ — True Team Fusion vs. Keyword-Only Overlap)**:
+   $$\text{PCI}_{ij} = \frac{S_{ij}}{1 + C_{ij}}$$
+   Distinguishes *"buzzword-only co-occurrence"* ($\text{PCI}_{ij} < 1$) from *"genuine cross-paradigm team collaboration"* ($\text{PCI}_{ij} \ge 2$).
+3. **Structural Hole Opportunity Score ($\text{SHO}_{ij}$)**:
+   $$\text{SHO}_{ij} = \frac{\sqrt{M_i \cdot M_j} \cdot \sqrt{F_i \cdot F_j}}{1 + \log_2(1 + S_{ij} + 2 C_{ij})}$$
+   Automatically ranks pairs of high-momentum ($M$, 5-year OpenAlex citation growth) and high-freshness ($F$, post-2018 share) paradigms with sparse existing connections. On the Metallic Glass dataset, $\text{SHO}_{ij}$ automatically surfaces **High-Entropy Alloys × AI4Science** as the **#1 Structural Hole** (`SHO = 54.16`, `PCI = 0.00`, `S = 0`, `C = 2`, `M = 2.97x`).
+
+---
+
+## Core Research School Insights (3 Figures + Quantitative Report)
+
+Read the full report & methodology in [`docs/school_insights.md`](docs/school_insights.md):
+
+1. **Scientific Paradigm Landscape & Co-Occurrence Matrix** ([`fig1_school_landscape_structure.png`](docs/figures/fig1_school_landscape_structure.png)) — 6×6 paper co-occurrence matrix ($C_{ij}$) paired with scholar scale, 2018+ freshness, and OpenAlex average `h-index`.
+2. **Inter-Paradigm Super-Network & #1 Structural Hole** ([`fig2_inter_school_network.png`](docs/figures/fig2_inter_school_network.png)) — Hub-and-spoke collaboration network ($S_{ij}$) with the dashed crimson **#1 SHO Structural Hole (`SHO = 54.16`)**, 6×6 social matrix, and cross-paradigm openness bars.
+3. **3-Generation Paradigm Evolution (2000–2025)** ([`fig3_school_evolution_ai4sci.png`](docs/figures/fig3_school_evolution_ai4sci.png)) — 2012–2024 OpenAlex citation curves, 5-year citation momentum (`AI4Science 3.90x`, `High-Entropy 2.26x`, classical paradigms `1.46–1.69x`), and 25-year corpus evolution.
+
+---
+
+## Universal CLI (`paradigm-net`) & Antigravity Skill
+
+Zero external npm dependencies (Node.js ≥ 18). Driven by any domain JSON config (see [`configs/metallic_glass.json`](configs/metallic_glass.json)):
+
+```bash
+# 1. Offline end-to-end verification on Metallic Glass (analyze + 3 SVG/PNG figures + report)
+node cli/paradigm-net.mjs run --config configs/metallic_glass.json --skip-fetch
+
+# 2. Initialize a new domain config (e.g., Solid-State Battery, Perovskites, Embodied AI)
+node cli/paradigm-net.mjs init --topic "Solid-State Battery" --out configs/solid_state_battery.json
+
+# 3. Fetch OpenAlex data + compute Q, PCI, SHO + render 3 figures & Markdown report
+node cli/paradigm-net.mjs run --config configs/solid_state_battery.json --limit 300
+
+# Individual subcommands
+node cli/paradigm-net.mjs fetch   --config configs/<slug>.json --limit 300
+node cli/paradigm-net.mjs analyze --config configs/<slug>.json
+node cli/paradigm-net.mjs build
+```
+
+### Antigravity Skill
+Registered at [`.agents/skills/paradigm-network-insights/SKILL.md`](.agents/skills/paradigm-network-insights/SKILL.md). In any Antigravity session in this workspace, simply ask the agent to *"analyze research paradigms and structural holes for `<any scientific topic>`"* to automatically generate `paradigms.json`, run the CLI, and deliver the 3 figures + SHO/PCI report.
+
+---
+
+## Project Structure
 
 ```text
 NetworkScience/
-├── run_pipeline.mjs                         # One-command reproducible pipeline runner
+├── cli/
+│   └── paradigm-net.mjs                     # Universal zero-dependency CLI (init/fetch/analyze/build/run)
+├── configs/
+│   └── metallic_glass.json                  # Sample 6-paradigm domain config
+├── .agents/skills/
+│   └── paradigm-network-insights/SKILL.md   # Reusable Antigravity Skill specification
 ├── src/
-│   ├── fetch/
-│   │   ├── enrich_authors.mjs               # Data cleaning, disambiguation & OpenAlex API enrichment
-│   │   └── legacy/fetch_by_author_id.ps1
-│   ├── analyze/
-│   │   └── analyze_schools.mjs              # Community detection (Modularity Q), school DNA & inter-school matrix
+│   ├── fetch/enrich_authors.mjs             # Data cleaning, disambiguation & OpenAlex Authors API enrichment
+│   ├── analyze/analyze_schools.mjs          # Standalone Metallic Glass paradigm analyzer
 │   └── build/
-│       ├── render_school_figures.mjs        # Generates 3 publication-grade SVG + 2x PNG school insight figures
-│       ├── build_school_report.mjs          # Generates docs/school_insights.md
-│       └── legacy/                          # Legacy PowerShell HTML builder & local server
+│       ├── render_school_figures.mjs        # 3 publication-grade SVG + 2x PNG figure renderer
+│       └── build_school_report.mjs          # Quantitative Markdown & methodology report builder
 ├── data/
 │   ├── raw/                                 # Original OpenAlex network JSON & CSV
-│   └── processed/                           # Cleaned corpus, network, OpenAlex profiles & school_insights.json
+│   └── processed/                           # Cleaned corpus, OpenAlex profiles & school_insights.json
 ├── docs/
-│   ├── school_insights.md                   # Core Research School Insights & Network Explanation report
-│   └── figures/                             # 3 Core Research School figures (SVG + 2x PNG)
-├── index.html                               # Interactive ECharts 5 collaboration network (GitHub Pages ready)
-├── metallic_glass_final_network.html        # Standalone interactive network
+│   ├── school_insights.md                   # Full report with PCI_ij, SHO_ij & methodology
+│   └── figures/                             # 3 Core Insight figures (SVG + 2x PNG)
+├── index.html                               # Interactive ECharts 5 network (GitHub Pages ready)
 ├── metallic_glass_slides.html               # 8-page presentation slides
-└── slides_assets/                           # High-res slide screenshots
+└── package.json
 ```
-
-## Quick Start
-
-### 1. Reproduce the Research School Pipeline (Node.js ≥ 18, zero npm dependencies)
-```bash
-# Full run (clean + OpenAlex API enrichment + school analysis + 3 figures + report)
-node run_pipeline.mjs
-
-# Fast offline rebuild (uses cached data/processed/author_profiles.json)
-node run_pipeline.mjs --skip-api
-```
-
-### 2. Explore the Interactive Network
-- Open `index.html` directly in any browser (or enable **GitHub Pages** on `main`).
-- Or run the local HTTP server:
-  ```powershell
-  pwsh -ExecutionPolicy Bypass -File .\src\build\legacy\serve.ps1
-  ```
 
 ## Data Source
-All bibliographic and school-level aggregated metrics are retrieved from [OpenAlex](https://openalex.org/).
+All bibliographic and author-level metrics (`h-index`, citations, `counts_by_year`) are retrieved from [OpenAlex](https://openalex.org/).
