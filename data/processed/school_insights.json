@@ -1,5 +1,7 @@
 {
-  "generatedAt": "2026-12-23T02:09:08.758Z",
+  "generatedAt": "2026-12-23T02:51:27.136Z",
+  "topic": "Metallic Glass & AI4Science",
+  "topicZh": "金属玻璃与 AI4Science",
   "network": {
     "totalPapers": 817,
     "totalNodes": 1279,
@@ -741,6 +743,158 @@
       "target": "ai4sci",
       "weight": 2,
       "fcWeight": 0
+    }
+  ],
+  "structuralHoles": [
+    {
+      "pair": "高熵与多主元非晶 × AI4Science 学派",
+      "source": "hea_mpea",
+      "target": "ai4sci",
+      "shoScore": 54.16,
+      "socialEdges": 0,
+      "paperCoOccur": 2,
+      "couplingAuthenticity": 0,
+      "combinedMomentum": 2.97
+    },
+    {
+      "pair": "力学与剪切带 × AI4Science 学派",
+      "source": "mechanics_shear",
+      "target": "ai4sci",
+      "shoScore": 17.66,
+      "socialEdges": 11,
+      "paperCoOccur": 2,
+      "couplingAuthenticity": 3.67,
+      "combinedMomentum": 2.39
+    },
+    {
+      "pair": "非晶物理与弛豫 × AI4Science 学派",
+      "source": "amorphous_physics",
+      "target": "ai4sci",
+      "shoScore": 17.5,
+      "socialEdges": 12,
+      "paperCoOccur": 4,
+      "couplingAuthenticity": 2.4,
+      "combinedMomentum": 2.54
+    },
+    {
+      "pair": "热力学与 GFA × AI4Science 学派",
+      "source": "thermo_gfa",
+      "target": "ai4sci",
+      "shoScore": 15.79,
+      "socialEdges": 2,
+      "paperCoOccur": 5,
+      "couplingAuthenticity": 0.33,
+      "combinedMomentum": 2.39
+    },
+    {
+      "pair": "非晶物理与弛豫 × 高熵与多主元非晶",
+      "source": "amorphous_physics",
+      "target": "hea_mpea",
+      "shoScore": 14.29,
+      "socialEdges": 6,
+      "paperCoOccur": 0,
+      "couplingAuthenticity": 6,
+      "combinedMomentum": 1.94
+    },
+    {
+      "pair": "BMG 成分与制备 × AI4Science 学派",
+      "source": "bmg_synthesis",
+      "target": "ai4sci",
+      "shoScore": 13.7,
+      "socialEdges": 101,
+      "paperCoOccur": 18,
+      "couplingAuthenticity": 5.32,
+      "combinedMomentum": 2.57
+    },
+    {
+      "pair": "BMG 成分与制备 × 高熵与多主元非晶",
+      "source": "bmg_synthesis",
+      "target": "hea_mpea",
+      "shoScore": 9.15,
+      "socialEdges": 51,
+      "paperCoOccur": 6,
+      "couplingAuthenticity": 7.29,
+      "combinedMomentum": 1.95
+    },
+    {
+      "pair": "高熵与多主元非晶 × 力学与剪切带",
+      "source": "hea_mpea",
+      "target": "mechanics_shear",
+      "shoScore": 8.36,
+      "socialEdges": 21,
+      "paperCoOccur": 6,
+      "couplingAuthenticity": 3,
+      "combinedMomentum": 1.82
+    },
+    {
+      "pair": "高熵与多主元非晶 × 热力学与 GFA",
+      "source": "hea_mpea",
+      "target": "thermo_gfa",
+      "shoScore": 8.04,
+      "socialEdges": 7,
+      "paperCoOccur": 6,
+      "couplingAuthenticity": 1,
+      "combinedMomentum": 1.82
+    },
+    {
+      "pair": "非晶物理与弛豫 × BMG 成分与制备",
+      "source": "amorphous_physics",
+      "target": "bmg_synthesis",
+      "shoScore": 3.45,
+      "socialEdges": 194,
+      "paperCoOccur": 117,
+      "couplingAuthenticity": 1.64,
+      "combinedMomentum": 1.67
+    },
+    {
+      "pair": "非晶物理与弛豫 × 力学与剪切带",
+      "source": "amorphous_physics",
+      "target": "mechanics_shear",
+      "shoScore": 3.33,
+      "socialEdges": 69,
+      "paperCoOccur": 30,
+      "couplingAuthenticity": 2.23,
+      "combinedMomentum": 1.56
+    },
+    {
+      "pair": "BMG 成分与制备 × 力学与剪切带",
+      "source": "bmg_synthesis",
+      "target": "mechanics_shear",
+      "shoScore": 3.12,
+      "socialEdges": 239,
+      "paperCoOccur": 151,
+      "couplingAuthenticity": 1.57,
+      "combinedMomentum": 1.58
+    },
+    {
+      "pair": "BMG 成分与制备 × 热力学与 GFA",
+      "source": "bmg_synthesis",
+      "target": "thermo_gfa",
+      "shoScore": 2.83,
+      "socialEdges": 171,
+      "paperCoOccur": 77,
+      "couplingAuthenticity": 2.19,
+      "combinedMomentum": 1.57
+    },
+    {
+      "pair": "热力学与 GFA × 力学与剪切带",
+      "source": "thermo_gfa",
+      "target": "mechanics_shear",
+      "shoScore": 2.79,
+      "socialEdges": 59,
+      "paperCoOccur": 16,
+      "couplingAuthenticity": 3.47,
+      "combinedMomentum": 1.46
+    },
+    {
+      "pair": "非晶物理与弛豫 × 热力学与 GFA",
+      "source": "amorphous_physics",
+      "target": "thermo_gfa",
+      "shoScore": 2.6,
+      "socialEdges": 100,
+      "paperCoOccur": 48,
+      "couplingAuthenticity": 2.04,
+      "combinedMomentum": 1.56
     }
   ],
   "yearlySchoolPapers": [

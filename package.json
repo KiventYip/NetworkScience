@@ -1,0 +1,17 @@
+{
+  "name": "paradigm-network-insights",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dual-Layer Scientific Paradigm & Collaboration Network Insights CLI (OpenAlex + Structural Hole Discovery)",
+  "bin": {
+    "paradigm-net": "./cli/paradigm-net.mjs"
+  },
+  "scripts": {
+    "pipeline": "node run_pipeline.mjs",
+    "pipeline:offline": "node run_pipeline.mjs --skip-api",
+    "analyze:mg": "node cli/paradigm-net.mjs run --config configs/metallic_glass.json --skip-fetch"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

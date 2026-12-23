@@ -22,6 +22,10 @@ function main() {
     `| ${i + 1} | **${scName[l.source]} ↔ ${scName[l.target]}** | **${l.weight}** | ${l.fcWeight} |`
   ).join('\n');
 
+  const shoRows = (data.structuralHoles || []).slice(0, 5).map((h, i) =>
+    `| ${i + 1} | **${h.pair}** | **${h.shoScore.toFixed(2)}** | ${h.socialEdges} | ${h.paperCoOccur} | ${h.combinedMomentum}x | ${h.couplingAuthenticity} |`
+  ).join('\n');
+
   const md = `# 金属玻璃领域六大研究学派洞察与网络说明（Scientific Paradigm Insights）
 
 > 本报告由可复现流水线（\`node run_pipeline.mjs\`）自动生成：对原始 OpenAlex 文献数据集进行去噪后，按**科学范式与研究主题**（而非大学或个人）划分为 **6 大研究学派**——**非晶物理与弛豫动力学、BMG 成分与制备、高熵合金与多主元非晶、热力学与 GFA、力学行为与剪切带、AI4Science 与材料信息学**——结合合作网络拓扑与 OpenAlex 2012–2024 年历年被引数据，提炼出 **3 张核心学派洞察图** 与网络说明。
@@ -71,6 +75,14 @@ ${schoolRows}
 | 排名 | 跨学派融合通道 | 总合作边数 | 其中一作→通讯边 |
 | :---: | --- | :---: | :---: |
 ${bridgeRows}
+
+### 算法自动识别：Top 5 高价值结构洞机会（Structural Hole Opportunity, $\text{SHO}_{ij}$）
+
+> 计算公式：$\text{SHO}_{ij} = \frac{\sqrt{M_i \cdot M_j} \cdot \sqrt{F_i \cdot F_j}}{1 + \log_2(1 + S_{ij} + 2 C_{ij})}$，综合评估两个学派的增长动能（$M$）、前沿度（$F$）与现有社会/概念连接稀疏度（$S_{ij}, C_{ij}$）。
+
+| 排名 | 潜在跨范式交叉机会 | SHO 机会分 | 现有合作边 ($S_{ij}$) | 同篇共现 ($C_{ij}$) | 联合动能 ($M$) | 耦合真实度 (PCA) |
+| :---: | --- | :---: | :---: | :---: | :---: | :---: |
+${shoRows}
 
 ---
 

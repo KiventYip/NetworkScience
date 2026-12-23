@@ -1,0 +1,82 @@
+{
+  "topic": "Metallic Glass & AI4Science",
+  "topicZh": "金属玻璃与 AI4Science",
+  "openalexQuery": "metallic glass OR bulk metallic glass OR amorphous alloy",
+  "recentYearCutoff": 2018,
+  "rawData": {
+    "papersCsv": "data/processed/clean_papers.csv",
+    "networkJson": "data/processed/clean_network.json",
+    "authorProfilesJson": "data/processed/author_profiles.json"
+  },
+  "primaryPriority": [
+    "ai4sci",
+    "hea_mpea",
+    "mechanics_shear",
+    "thermo_gfa",
+    "amorphous_physics",
+    "bmg_synthesis"
+  ],
+  "paradigms": [
+    {
+      "id": "amorphous_physics",
+      "name": "非晶物理与弛豫动力学学派",
+      "shortName": "非晶物理与弛豫",
+      "tinyName": "非晶物理",
+      "enName": "Amorphous Physics & Relaxation Dynamics",
+      "focus": "β弛豫、空间非均匀性、玻璃转变与过冷液体动力学",
+      "color": "#2563eb",
+      "pattern": "relaxation|dynamics|fragility|heterogeneit|icosahedr|short[\\s-]range|medium[\\s-]range|free\\s*volume|glass\\s*transition|supercooled|boson\\s*peak|aging|rejuvenation|diffusion|viscosity|liquid[\\s-]liquid|atomic\\s*structure"
+    },
+    {
+      "id": "bmg_synthesis",
+      "name": "大块金属玻璃成分与制备学派",
+      "shortName": "BMG 成分与制备",
+      "tinyName": "BMG制备",
+      "enName": "Bulk Metallic Glass Composition & Synthesis",
+      "focus": "Zr/Cu/Fe/Pd 块体非晶合金体系、热塑成形与增材制造",
+      "color": "#059669",
+      "isMotherHub": true,
+      "pattern": "bulk\\s*metallic|bmg\\b|metallic\\s*glass|amorphous\\s*alloy|composition|synthesis|casting|thermoplastic|additive\\s*manufacturing|3d\\s*print|ribbon|thin\\s*film|vitreloy|zr[\\s-]based|cu[\\s-]zr|fe[\\s-]based|pd[\\s-]based"
+    },
+    {
+      "id": "hea_mpea",
+      "name": "高熵合金与多主元非晶学派",
+      "shortName": "高熵与多主元非晶",
+      "tinyName": "高熵非晶",
+      "enName": "High-Entropy Alloys & Multi-Principal-Element Glasses",
+      "focus": "高熵合金、高熵块体非晶、鸡尾酒效应与多主元协同设计",
+      "color": "#dc2626",
+      "pattern": "high[\\s-]entropy|multi[\\s-]principal|equiatomic|cantor|medium[\\s-]entropy|\\bheas?\\b|\\bhe[\\s-]?bmgs?\\b|cocktail\\s*effect"
+    },
+    {
+      "id": "thermo_gfa",
+      "name": "热力学与玻璃形成能力学派",
+      "shortName": "热力学与 GFA",
+      "tinyName": "热力学GFA",
+      "enName": "Thermodynamics & Glass-Forming Ability (GFA)",
+      "focus": "玻璃形成能力判据、晶化动力学、形核与过冷液相区稳定性",
+      "color": "#7c3aed",
+      "pattern": "glass[\\s-]forming|\\bgfa\\b|thermodynamic|crystallization|stability|enthalpy|phase\\s*diagram|calorimet|undercooled|nucleation|kinetics|eutectic|liquidus|fragility\\s*index"
+    },
+    {
+      "id": "mechanics_shear",
+      "name": "力学行为与剪切带机制学派",
+      "shortName": "力学与剪切带",
+      "tinyName": "力学剪切带",
+      "enName": "Mechanical Behavior & Shear Band Mechanics",
+      "focus": "室温塑性、剪切带演化、STZ 机制、锯齿流变与强韧化",
+      "color": "#ea580c",
+      "pattern": "mechanical|shear\\s*band|plasticit|ductilit|fracture|toughness|strength|hardness|deformation|serrated|yield|\\bstz\\b|shear\\s*transformation|fatigue|creep|nanoindentation|modulus|elastic"
+    },
+    {
+      "id": "ai4sci",
+      "name": "AI4Science 与材料信息学学派",
+      "shortName": "AI4Science 学派",
+      "tinyName": "AI4Sci",
+      "enName": "AI4Science & Materials Informatics",
+      "focus": "机器学习 GFA 预测、神经网络势函数、高通量筛选与数据驱动设计",
+      "color": "#0891b2",
+      "pattern": "machine\\s*learning|deep\\s*learning|neural\\s*network|artificial\\s*intelligence|materials\\s*informatics|high[\\s-]throughput|data[\\s-]driven|random\\s*forest|graph\\s*neural|gaussian\\s*process|bayesian|active\\s*learning|surrogate|descriptor|combinatorial|predicting.*glass"
+    }
+  ]
+}
