@@ -1,22 +1,27 @@
-# OS
-.DS_Store
-Thumbs.db
-
-# Editors / IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Python / Jupyter
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
-env/
-.ipynb_checkpoints/
-
-# Logs & temp
+# Temporary & intermediate files
 *.log
 *.tmp
+.DS_Store
+Thumbs.db
+fetch_openalex.py
+fetch_openalex.ps1
+fetch_1000.ps1
+fetch_5scholars.ps1
+fetch_full_merged.ps1
+fetch_4000.ps1
+fetch_balanced.ps1
+fetch_targeted_scholars.ps1
+fetch_4_overseas.ps1
+build_html.ps1
+build_5scholars_html.ps1
+build_merged_network.ps1
+clean_and_rebuild.ps1
+disambiguate_authors.ps1
+strip_cn.ps1
+network_data.json
+network_5scholars.json
+metallic_glass_1000_network.*
+metallic_glass_5scholars_network.*
+metallic_glass_merged_network.*
+metallic_glass_full_merged_network.*
+metallic_glass_4000_network.*

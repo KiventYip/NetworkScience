@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金属玻璃领域科研合作网络与 AI4Science 交叉演化</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f1f5f9; color: #0f172a; }
+    .deck-bar { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #ffffff; border-bottom: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; z-index: 100; }
+    .deck-bar .nav { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+    .btn { padding: 4px 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #334155; cursor: pointer; font-size: 12px; }
+    .btn:hover { background: #f8fafc; }
+    .btn.primary { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+    .slides-wrap { padding-top: 56px; padding-bottom: 24px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+    .slide { width: 1120px; height: 630px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; box-shadow: 0 4px 20px rgba(15,23,42,0.06); padding: 36px 44px; display: none; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+    .slide.active { display: flex; }
+    .slide-header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 18px; }
+    .slide-header h2 { font-size: 22px; color: #0f172a; font-weight: 700; }
+    .slide-header .tag { font-size: 12px; color: #1d4ed8; background: #eff6ff; padding: 3px 10px; border-radius: 12px; font-weight: 600; }
+    .slide-body { flex: 1; display: flex; gap: 24px; overflow: hidden; }
+    .slide-footer { font-size: 11px; color: #94a3b8; display: flex; justify-content: space-between; border-top: 1px solid #f1f5f9; padding-top: 8px; margin-top: 12px; }
+
+    /* Cover */
+    .cover { justify-content: center; align-items: flex-start; background: linear-gradient(135deg, #ffffff 60%, #eff6ff 100%); }
+    .cover h1 { font-size: 36px; line-height: 1.3; color: #0f172a; margin-bottom: 14px; max-width: 820px; }
+    .cover p { font-size: 16px; color: #475569; margin-bottom: 28px; max-width: 720px; line-height: 1.6; }
+    .stat-pills { display: flex; gap: 12px; flex-wrap: wrap; }
+    .stat-pill { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px 18px; box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+    .stat-pill .num { font-size: 22px; font-weight: 700; color: #1d4ed8; }
+    .stat-pill .lbl { font-size: 12px; color: #64748b; margin-top: 2px; }
+
+    /* 3-col cards */
+    .cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; width: 100%; }
+    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+    .card h3 { font-size: 15px; color: #1e293b; border-left: 3px solid #1d4ed8; padding-left: 8px; }
+    .card ul { padding-left: 18px; font-size: 13px; color: #475569; line-height: 1.65; }
+
+    /* Left-img Right-text */
+    .left-img { flex: 1.35; display: flex; align-items: center; justify-content: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; }
+    .left-img img { width: 100%; height: 100%; object-fit: contain; }
+    .right-text { flex: 1; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+    .right-text .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; }
+    .right-text h4 { font-size: 14px; color: #0f172a; margin-bottom: 6px; }
+    .right-text p, .right-text li { font-size: 12.5px; color: #475569; line-height: 1.55; }
+    .right-text ul { padding-left: 16px; }
+
+    /* Dual-img */
+    .dual-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; width: 100%; height: 100%; }
+    .dual-col { display: flex; flex-direction: column; gap: 8px; height: 100%; }
+    .dual-col .img-box { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; }
+    .dual-col .img-box img { width: 100%; height: 100%; object-fit: contain; }
+    .dual-col .cap { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 12px; font-size: 12px; color: #334155; line-height: 1.5; }
+
+    @media print {
+      .deck-bar { display: none; }
+      .slides-wrap { padding: 0; gap: 0; }
+      .slide { display: flex !important; page-break-after: always; box-shadow: none; border: none; width: 100%; height: 100vh; }
+    }
+  </style>
+</head>
+<body>
+  <div class="deck-bar">
+    <div style="font-weight:600;font-size:13px;">金属玻璃领域科研合作网络汇报 Slides</div>
+    <div class="nav">
+      <button class="btn" onclick="prevSlide()">← 上一页</button>
+      <span id="pageInfo">1 / 8</span>
+      <button class="btn" onclick="nextSlide()">下一页 →</button>
+      <button class="btn primary" onclick="window.print()">🖨 导出 PDF</button>
+    </div>
+  </div>
+
+  <div class="slides-wrap">
+    <!-- P1 -->
+    <section class="slide cover active">
+      <div>
+        <div style="font-size:13px;font-weight:600;color:#1d4ed8;margin-bottom:10px;">OPENALEX 学术知识图谱 · 科研合作网络分析</div>
+        <h1>金属玻璃领域科研合作网络与<br/>AI4Science 交叉演化</h1>
+        <p>基于 OpenAlex 约 4,000 篇高被引与前沿文献，构建“第一作者 → 通讯作者”任务流向与共同作者合作双层网络，揭示五大研究领域格局与机器学习交叉渗透路径。</p>
+        <div class="stat-pills">
+          <div class="stat-pill"><div class="num">9,517</div><div class="lbl">学者节点（全量保留）</div></div>
+          <div class="stat-pill"><div class="num">3,338</div><div class="lbl">一作-通讯映射记录</div></div>
+          <div class="stat-pill"><div class="num">16,699</div><div class="lbl">双层合作连线</div></div>
+          <div class="stat-pill"><div class="num">5 大领域</div><div class="lbl">物理/制备/GFA/力学/AI4Sci</div></div>
+        </div>
+      </div>
+      <div class="slide-footer" style="width:100%;"><span>数据源：OpenAlex API</span><span>按 ← / → 键翻页</span></div>
+    </section>
+
+    <!-- P2 -->
+    <section class="slide">
+      <div class="slide-header"><h2>数据底座与网络建模方法</h2><span class="tag">P2 · 方法论</span></div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="card">
+            <h3>1. 4000+ 篇多源数据配比</h3>
+            <ul>
+              <li><b>高被引底图（1000 篇）</b>：金属玻璃领域全球高被引基石文献，奠定领域全貌。</li>
+              <li><b>核心学派深化（~2000 篇）</b>：围绕领域高产代表性学者及其合作圈深化拉取，增强连通性。</li>
+              <li><b>AI4Science 专题（~1000 篇）</b>：检索 ML / 神经网络 / 高通量材料信息学文献。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>2. 双层关系连线定义</h3>
+            <ul>
+              <li><b>实线（粗）— 一作 → 通讯</b>：反映课题组内部核心任务分配、师承培养与成果产出主干。</li>
+              <li><b>虚线（细）— 共同作者</b>：捕捉同组协作与跨课题组横向联合，将离散节点串联成网。</li>
+              <li><b>中心度排序</b>：综合发文量与网络度中心性，支持 200 ~ 全量动态凝练。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>3. 极简灰白学术视觉编码</h3>
+            <ul>
+              <li><b>深灰实心人形</b>：通讯作者 / 一作兼通讯核心学者。</li>
+              <li><b>浅灰描边人形</b>：第一作者 / 外围青年学者。</li>
+              <li><b>5 色领域圆环</b>：蓝(非晶物理)、绿(成分制备)、紫(GFA)、橙(力学剪切带)、青(AI4Sci)。</li>
+              <li><b>琥珀金高亮框</b>：跨 2 个及以上领域的桥梁学者。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>2 / 8</span></div>
+    </section>
+
+    <!-- P3 -->
+    <section class="slide">
+      <div class="slide-header"><h2>5 大研究领域版图总览</h2><span class="tag">P3 · Force 400 节点</span></div>
+      <div class="slide-body">
+        <div class="left-img"><img src="slides_assets/shot1.png" alt="5大领域总览" /></div>
+        <div class="right-text">
+          <div class="box">
+            <h4>五大细分方向自然聚团（400 核心学者 / 412 连线）</h4>
+            <ul>
+              <li><b>非晶物理与弛豫动力学</b>：聚焦微观非均匀性、β 弛豫与原子尺度动力学。</li>
+              <li><b>大块金属玻璃成分与制备</b>：以块体合金体系开发、高熵非晶与制备工艺为核心。</li>
+              <li><b>热力学与玻璃形成能力（GFA）</b>：关注过冷液相区、晶化动力学与热稳定性。</li>
+              <li><b>力学行为与剪切带机制</b>：围绕室温塑性、剪切带演化与强韧化机理。</li>
+              <li><b>AI4Science</b>：机器学习势函数、GFA 预测与高通量筛选。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>跨领域桥梁学者（琥珀金边框）</h4>
+            <p>同时活跃于多个细分方向的学者在网络中承担枢纽角色，连接理论物理、实验制备与数据驱动研究。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>3 / 8</span></div>
+    </section>
+
+    <!-- P4 -->
+    <section class="slide">
+      <div class="slide-header"><h2>尺度对比：核心骨架 vs 全景学术星云</h2><span class="tag">P4 · 动态凝练对比</span></div>
+      <div class="slide-body">
+        <div class="dual-wrap">
+          <div class="dual-col">
+            <div class="img-box"><img src="slides_assets/shot2.png" alt="200节点" /></div>
+            <div class="cap"><b>200 核心节点（194 条连线）</b>：极简核心骨架，过滤外围低频节点后，领域内最高产、中心度最高的领军学者与主干合作脉络一目了然。</div>
+          </div>
+          <div class="dual-col">
+            <div class="img-box"><img src="slides_assets/shot3.png" alt="1000节点" /></div>
+            <div class="cap"><b>1000 凝练节点（1,250 条连线）</b>：全景学术星云，完整呈现五大领域外围青年学者与分支课题组，适合宏观态势洞察与长尾人才发现。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>4 / 8</span></div>
+    </section>
+
+    <!-- P5 -->
+    <section class="slide">
+      <div class="slide-header"><h2>拓扑对比：领域内聚 vs 跨界连接</h2><span class="tag">P5 · 布局对比</span></div>
+      <div class="slide-body">
+        <div class="dual-wrap">
+          <div class="dual-col">
+            <div class="img-box"><img src="slides_assets/shot1.png" alt="Force布局" /></div>
+            <div class="cap"><b>Force 力导向布局</b>：按研究领域引力聚团，清晰展示各方向内部紧密的课题组群落与核心带头人。</div>
+          </div>
+          <div class="dual-col">
+            <div class="img-box"><img src="slides_assets/shot4.png" alt="Circle布局" /></div>
+            <div class="cap"><b>Circle 环形拓扑布局</b>：所有学者等距排列于圆周，弦线密度直观暴露<b>跨领域合作紧密度</b>与高频跨界通道。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>5 / 8</span></div>
+    </section>
+
+    <!-- P6 -->
+    <section class="slide">
+      <div class="slide-header"><h2>核心关系深挖：“一作 → 通讯”师承与产出网络</h2><span class="tag">P6 · 仅一作-通讯</span></div>
+      <div class="slide-body">
+        <div class="left-img"><img src="slides_assets/shot5.png" alt="仅一作-通讯" /></div>
+        <div class="right-text">
+          <div class="box">
+            <h4>剥离一般合作，聚焦任务主干（400 学者 / 112 核心连线）</h4>
+            <p>关闭虚线共同作者连线后，网络收敛为纯粹的<b>“第一作者 → 通讯作者”</b>有向产出关系，清晰还原课题组内部的科研任务流向。</p>
+          </div>
+          <div class="box">
+            <h4>关键洞察</h4>
+            <ul>
+              <li><b>星型辐射结构</b>：高产通讯作者周围环绕多名稳定产出的一作骨干，形成清晰的师承树。</li>
+              <li><b>双栖骨干（一作兼通讯）</b>：既作为一作深耕一线，又独立担任通讯作者带队，是领域的中坚力量。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>6 / 8</span></div>
+    </section>
+
+    <!-- P7 -->
+    <section class="slide">
+      <div class="slide-header"><h2>新兴交叉专题：AI4Science 如何切入金属玻璃</h2><span class="tag">P7 · AI4Sci 专题</span></div>
+      <div class="slide-body">
+        <div class="left-img"><img src="slides_assets/shot6.png" alt="AI4Sci专题" /></div>
+        <div class="right-text">
+          <div class="box">
+            <h4>AI4Science 交叉子网（188 学者 / 139 连线）</h4>
+            <p>通过筛选面板单独聚焦 <b>AI4Science（机器学习 / 高通量）</b>，可见该方向已形成独立的密集合作簇。</p>
+          </div>
+          <div class="box">
+            <h4>切入路径与交叉特征</h4>
+            <ul>
+              <li><b>成分与 GFA 预测</b>：利用机器学习模型替代传统试错法，加速大块金属玻璃成分设计。</li>
+              <li><b>高通量实验与计算协同</b>：与传统成分制备、热力学团队通过跨领域桥梁学者紧密耦合。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络</span><span>7 / 8</span></div>
+    </section>
+
+    <!-- P8 -->
+    <section class="slide">
+      <div class="slide-header"><h2>交互式下钻与科研管理落地价值</h2><span class="tag">P8 · 总结与应用</span></div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="card">
+            <h3>1. 人才识别与画像</h3>
+            <ul>
+              <li>通过“一作/通讯”双角色统计与中心度排序，快速定位领域领军学者、高产通讯导师及潜力青年一作。</li>
+              <li>点击任意节点即可查看所属机构、主攻领域与具体合作代表作。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>2. 跨组合作寻源</h3>
+            <ul>
+              <li>利用“跨领域桥梁学者”高亮标识，精准锁定连接传统实验与 AI4Science 的关键枢纽人物。</li>
+              <li>支持 Ctrl+多选节点一键「聚焦选中子网」，评估潜在合作团队的 1 跳关系网。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>3. 课题调研与汇报</h3>
+            <ul>
+              <li>滑杆支持 200 ~ 全量（9,517 节点）平滑缩放，兼顾宏观星云展示与微观骨架分析。</li>
+              <li>配套完整 CSV 核对表，支持后续 Gephi 深度拓扑计算与学术汇报导出。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>金属玻璃领域科研合作网络 · 汇报完毕</span><span>8 / 8</span></div>
+    </section>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let cur = 0;
+    function showSlide(i) {
+      cur = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === cur));
+      document.getElementById('pageInfo').textContent = (cur + 1) + ' / ' + slides.length;
+    }
+    function prevSlide() { showSlide(cur - 1); }
+    function nextSlide() { showSlide(cur + 1); }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') nextSlide();
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') prevSlide();
+    });
+  </script>
+</body>
+</html>
