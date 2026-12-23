@@ -1,55 +1,59 @@
-# Metallic Glass Academic Collaboration Network (金属玻璃领域学者关系网络)
+# NetworkScience — Metallic Glass Research Schools & AI4Science Collaboration Network
 
-An interactive academic collaboration & first-author–corresponding-author network visualization for the **Metallic Glass** and **AI4Science** research community, built with **OpenAlex API** and **ECharts 5**.
+An end-to-end, reproducible network science pipeline & interactive visualization for analyzing **Research Schools (研究学派)**, **Inter-School Knowledge Flow**, and **AI4Science Paradigm Evolution** in the Metallic Glass community, powered by **OpenAlex API** and **ECharts 5**.
 
-## Features
+## Core Research School Insights (3 Figures + Network Explanation)
 
-- **5 Research Domains Auto-Classification**:
-  - 非晶物理与弛豫动力学 (Amorphous Physics & Relaxation Dynamics)
-  - 大块金属玻璃成分与制备 (Bulk Metallic Glass Composition & Synthesis)
-  - 热力学与玻璃形成能力 (Thermodynamics & GFA)
-  - 力学行为与剪切带机制 (Mechanical Behavior & Shear Bands)
-  - AI4Science (Machine Learning & High-Throughput Materials Informatics)
-- **Dual-Layer Edges**:
-  - **Solid thick lines**: First Author → Corresponding Author (core mentorship & output backbone)
-  - **Dashed lines**: Co-author collaboration network
-- **Minimalist Academic Visual Encoding**:
-  - Custom SVG person-silhouette icons (solid dark grey = corresponding/core authors; light grey outline = first/peripheral authors; amber ring = cross-domain bridge scholars).
-- **Interactive Controls**:
-  - **Segmented Node Scale Slider** (`200 / 400 / 600 / 800 / 1000 / 2000 / 4000 / 6000 / All`) powered by **Skeleton-First + Edge-Driven Balanced Expansion** (zero isolated nodes in condensed views).
-  - **Real-time Gravity / Spacing Slider** (`force.gravity`, `repulsion`, `edgeLength`).
-  - **Force / Circle** layout toggle, **Year Range** filter, **Domain & Role** filter panel, **Author Search**, and **Double-Click Node** to focus on 1-hop ego-network.
-  - **2x DPI PNG Export** with auto-cropped whitespace, title/filter summary, and bottom legend.
+Read the full quantitative report in [`docs/school_insights.md`](docs/school_insights.md) (focusing on the **6 Scientific Paradigm Schools**: Amorphous Physics & Relaxation, BMG Composition & Synthesis, High-Entropy Alloys & Multi-Principal-Element Glasses, Thermodynamics & GFA, Mechanics & Shear Bands, and AI4Science):
 
-## Project Structure
+1. **Scientific Paradigm Landscape & Co-Occurrence Matrix** ([`fig1_school_landscape_structure.png`](docs/figures/fig1_school_landscape_structure.png)) — Quantifies 6×6 paper co-occurrence across the 6 scientific schools, highlighting High-Entropy Alloys (`avg h=82.0`, `#1`) and AI4Science (`80%` post-2018 papers).
+2. **Inter-Paradigm Super-Network & Knowledge Flow Corridors** ([`fig2_inter_school_network.png`](docs/figures/fig2_inter_school_network.png)) — Maps the hub-and-spoke collaboration network (`38.5%` cross-paradigm edges, `Modularity Q = 0.2787`), revealing BMG Synthesis as the central mother hub and the structural hole between High-Entropy Alloys and AI4Science.
+3. **3-Generation Paradigm Evolution (2000–2025)** ([`fig3_school_evolution_ai4sci.png`](docs/figures/fig3_school_evolution_ai4sci.png)) — Contrasts 2012–2024 OpenAlex citation trajectories, 5-year citation momentum (`AI4Science 3.90x`, `High-Entropy 2.26x`, classical paradigms `1.46–1.69x`), and the 25-year paradigm wave.
+
+## Pipeline Architecture
 
 ```text
-metallic_glass_network/
-├── index.html                          # Main interactive network (GitHub Pages ready)
-├── metallic_glass_final_network.html   # Standalone interactive network
-├── metallic_glass_slides.html          # 8-page presentation slides
-├── slides_assets/                      # High-res screenshots for slides
+NetworkScience/
+├── run_pipeline.mjs                         # One-command reproducible pipeline runner
+├── src/
+│   ├── fetch/
+│   │   ├── enrich_authors.mjs               # Data cleaning, disambiguation & OpenAlex API enrichment
+│   │   └── legacy/fetch_by_author_id.ps1
+│   ├── analyze/
+│   │   └── analyze_schools.mjs              # Community detection (Modularity Q), school DNA & inter-school matrix
+│   └── build/
+│       ├── render_school_figures.mjs        # Generates 3 publication-grade SVG + 2x PNG school insight figures
+│       ├── build_school_report.mjs          # Generates docs/school_insights.md
+│       └── legacy/                          # Legacy PowerShell HTML builder & local server
 ├── data/
-│   ├── metallic_glass_final_network.csv # Deduplicated first→corresponding author table
-│   └── network_4000.json               # Disambiguated full graph dataset
-├── scripts/
-│   ├── build_final_network.ps1         # HTML & CSV builder
-│   ├── fetch_by_author_id.ps1          # OpenAlex API fetcher
-│   └── serve.ps1                       # Local HTTP server (http://localhost:8765)
-├── .gitignore
-└── README.md
+│   ├── raw/                                 # Original OpenAlex network JSON & CSV
+│   └── processed/                           # Cleaned corpus, network, OpenAlex profiles & school_insights.json
+├── docs/
+│   ├── school_insights.md                   # Core Research School Insights & Network Explanation report
+│   └── figures/                             # 3 Core Research School figures (SVG + 2x PNG)
+├── index.html                               # Interactive ECharts 5 collaboration network (GitHub Pages ready)
+├── metallic_glass_final_network.html        # Standalone interactive network
+├── metallic_glass_slides.html               # 8-page presentation slides
+└── slides_assets/                           # High-res slide screenshots
 ```
 
 ## Quick Start
 
-### Option 1: Open Directly
-Open `index.html` directly in any modern browser (or enable **GitHub Pages** on the `main` branch).
+### 1. Reproduce the Research School Pipeline (Node.js ≥ 18, zero npm dependencies)
+```bash
+# Full run (clean + OpenAlex API enrichment + school analysis + 3 figures + report)
+node run_pipeline.mjs
 
-### Option 2: Run Local Server
-```powershell
-pwsh -ExecutionPolicy Bypass -File .\scripts\serve.ps1
+# Fast offline rebuild (uses cached data/processed/author_profiles.json)
+node run_pipeline.mjs --skip-api
 ```
-Then visit `http://localhost:8765/index.html` or `http://localhost:8765/metallic_glass_slides.html`.
+
+### 2. Explore the Interactive Network
+- Open `index.html` directly in any browser (or enable **GitHub Pages** on `main`).
+- Or run the local HTTP server:
+  ```powershell
+  pwsh -ExecutionPolicy Bypass -File .\src\build\legacy\serve.ps1
+  ```
 
 ## Data Source
-All bibliographic metadata is retrieved from the open scholarly graph [OpenAlex](https://openalex.org/).
+All bibliographic and school-level aggregated metrics are retrieved from [OpenAlex](https://openalex.org/).

@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780">
+<defs>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+<rect width="1400" height="780" fill="#f8fafc"/>
+<rect x="0" y="0" width="1400" height="86" fill="#ffffff"/>
+<line x1="0" y1="86" x2="1400" y2="86" stroke="#e2e8f0" stroke-width="1"/>
+<text x="36" y="38" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="700" fill="#0f172a">Figure 3 · 研究学派三代演进与范式跃迁（2000–2025 Paradigm Evolution）</text>
+<text x="36" y="64" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" fill="#475569">基于 OpenAlex 2012–2024 年被引曲线与 25 年核心语料，揭示“经典 BMG/物理/力学奠基 → 高熵多主元跃迁 → AI4Science 爆发”的三代范式演进</text>
+<rect x="1172" y="22" width="192" height="32" rx="16" fill="#ecfeff" stroke="#a5f3fc"/>
+<text x="1268" y="43" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#0e7490">Insight 3 · 范式演进</text>
+<rect x="28" y="102" width="324" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<rect x="28" y="102" width="5" height="72" rx="2" fill="#1d4ed8"/>
+<text x="48" y="135" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#1d4ed8">6 大</text>
+<text x="144" y="130" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0f172a">科学范式学派</text>
+<text x="144" y="151" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">覆盖 817 篇核心文献 / 1279 人</text>
+<rect x="368" y="102" width="324" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<rect x="368" y="102" width="5" height="72" rx="2" fill="#059669"/>
+<text x="388" y="135" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#059669">38.5%</text>
+<text x="484" y="130" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0f172a">跨学派合作占比</text>
+<text x="484" y="151" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">1043 条跨范式连线 (Q=0.2787)</text>
+<rect x="708" y="102" width="324" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<rect x="708" y="102" width="5" height="72" rx="2" fill="#dc2626"/>
+<text x="728" y="135" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#dc2626">2.26x</text>
+<text x="824" y="130" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0f172a">高熵学派增速</text>
+<text x="824" y="151" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">中位年 2017 · 均 h=82.0 居首</text>
+<rect x="1048" y="102" width="324" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<rect x="1048" y="102" width="5" height="72" rx="2" fill="#0891b2"/>
+<text x="1068" y="135" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#0891b2">3.90x</text>
+<text x="1164" y="130" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0f172a">AI4Sci 增速第一</text>
+<text x="1164" y="151" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">中位年 2020 · 2018+ 占 80%</text>
+<rect x="28" y="192" width="736" height="322" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<text x="50" y="222" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">六大研究学派 OpenAlex 人均年被引演化曲线（2012–2024）</text>
+<text x="50" y="241" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">高熵与多主元非晶学派领跑高被引曲线，AI4Science 自 2017 年起呈现最陡峭的指数爬坡</text>
+<line x1="92" y1="450.0" x2="732" y2="450.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="82" y="454.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">0</text>
+<line x1="92" y1="402.5" x2="732" y2="402.5" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="82" y="406.5" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">1,000</text>
+<line x1="92" y1="355.0" x2="732" y2="355.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="82" y="359.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2,000</text>
+<line x1="92" y1="307.5" x2="732" y2="307.5" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="82" y="311.5" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">3,000</text>
+<line x1="92" y1="260.0" x2="732" y2="260.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="82" y="264.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">4,000</text>
+<text x="92.0" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2012</text>
+<text x="198.7" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2014</text>
+<text x="305.3" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2016</text>
+<text x="412.0" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2018</text>
+<text x="518.7" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2020</text>
+<text x="625.3" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2022</text>
+<text x="732.0" y="468" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">2024</text>
+<line x1="358.7" y1="260" x2="358.7" y2="450" stroke="#94a3b8" stroke-dasharray="4,4"/>
+<text x="364.7" y="274" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#475569">2017+ 高熵与 AI4Sci 加速</text>
+<path d="M 92.0 418.2 L 145.3 415.8 L 198.7 411.2 L 252.0 408.8 L 305.3 406.4 L 358.7 399.2 L 412.0 396.9 L 465.3 387.6 L 518.7 378.5 L 572.0 372.6 L 625.3 364.8 L 678.7 365.0 L 732.0 352.3" fill="none" stroke="#2563eb" stroke-width="2" stroke-opacity="0.72"/>
+<circle cx="732.0" cy="352.3" r="3.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M 92.0 425.3 L 145.3 422.1 L 198.7 419.3 L 252.0 415.2 L 305.3 412.9 L 358.7 406.5 L 412.0 403.8 L 465.3 395.3 L 518.7 388.0 L 572.0 382.1 L 625.3 375.9 L 678.7 374.7 L 732.0 363.1" fill="none" stroke="#059669" stroke-width="2" stroke-opacity="0.72"/>
+<circle cx="732.0" cy="363.1" r="3.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M 92.0 420.2 L 145.3 418.0 L 198.7 411.4 L 252.0 404.5 L 305.3 400.2 L 358.7 386.3 L 412.0 369.7 L 465.3 357.6 L 518.7 336.9 L 572.0 319.0 L 625.3 293.0 L 678.7 289.9 L 732.0 261.6" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-opacity="0.96"/>
+<circle cx="732.0" cy="261.6" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M 92.0 412.3 L 145.3 410.9 L 198.7 404.9 L 252.0 401.7 L 305.3 399.6 L 358.7 393.3 L 412.0 392.5 L 465.3 385.0 L 518.7 378.8 L 572.0 373.5 L 625.3 366.1 L 678.7 368.3 L 732.0 358.7" fill="none" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.72"/>
+<circle cx="732.0" cy="358.7" r="3.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M 92.0 415.6 L 145.3 411.7 L 198.7 408.5 L 252.0 402.2 L 305.3 400.0 L 358.7 393.9 L 412.0 392.6 L 465.3 386.0 L 518.7 379.6 L 572.0 373.6 L 625.3 365.6 L 678.7 367.2 L 732.0 358.7" fill="none" stroke="#ea580c" stroke-width="2" stroke-opacity="0.72"/>
+<circle cx="732.0" cy="358.7" r="3.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M 92.0 445.5 L 145.3 444.1 L 198.7 444.0 L 252.0 442.4 L 305.3 439.6 L 358.7 434.7 L 412.0 427.9 L 465.3 416.1 L 518.7 399.6 L 572.0 393.2 L 625.3 385.9 L 678.7 370.6 L 732.0 352.5" fill="none" stroke="#0891b2" stroke-width="3.2" stroke-opacity="0.96"/>
+<circle cx="732.0" cy="352.5" r="4.5" fill="#0891b2" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="58" y1="482" x2="76" y2="482" stroke="#2563eb" stroke-width="3"/>
+<text x="82" y="486" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">非晶物理与弛豫</text>
+<line x1="292" y1="482" x2="310" y2="482" stroke="#059669" stroke-width="3"/>
+<text x="316" y="486" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">BMG 成分与制备</text>
+<line x1="526" y1="482" x2="544" y2="482" stroke="#dc2626" stroke-width="3"/>
+<text x="550" y="486" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">高熵与多主元非晶</text>
+<line x1="58" y1="499" x2="76" y2="499" stroke="#7c3aed" stroke-width="3"/>
+<text x="82" y="503" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">热力学与 GFA</text>
+<line x1="292" y1="499" x2="310" y2="499" stroke="#ea580c" stroke-width="3"/>
+<text x="316" y="503" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">力学与剪切带</text>
+<line x1="526" y1="499" x2="544" y2="499" stroke="#0891b2" stroke-width="3"/>
+<text x="550" y="503" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">AI4Science 学派</text>
+<rect x="780" y="192" width="592" height="322" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<text x="802" y="222" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">三代研究学派增长动能（2020–24 vs 2015–19 引文倍率）</text>
+<text x="802" y="241" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">第三代 AI4Sci (3.90x) → 第二代高熵非晶 (2.26x) → 第一代经典四大范式 (1.46–1.69x)</text>
+<line x1="1002.0" y1="260" x2="1002.0" y2="490" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="802" y="288" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">1. AI4Science 学派</text>
+<rect x="932" y="276" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="276" width="273.0" height="16" rx="8" fill="#0891b2" fill-opacity="0.9"/>
+<text x="1213" y="289" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#0891b2">3.90x</text>
+<text x="1354" y="288" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2020</text>
+<text x="802" y="326" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">2. 高熵与多主元非晶</text>
+<rect x="932" y="314" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="314" width="158.2" height="16" rx="8" fill="#dc2626" fill-opacity="0.9"/>
+<text x="1098.2" y="327" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#dc2626">2.26x</text>
+<text x="1354" y="326" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2017</text>
+<text x="802" y="364" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">3. BMG 成分与制备</text>
+<rect x="932" y="352" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="352" width="118.3" height="16" rx="8" fill="#059669" fill-opacity="0.9"/>
+<text x="1058.3" y="365" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#059669">1.69x</text>
+<text x="1354" y="364" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2011</text>
+<text x="802" y="402" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">4. 非晶物理与弛豫</text>
+<rect x="932" y="390" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="390" width="116.2" height="16" rx="8" fill="#2563eb" fill-opacity="0.9"/>
+<text x="1056.2" y="403" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#2563eb">1.66x</text>
+<text x="1354" y="402" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2009</text>
+<text x="802" y="440" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">5. 力学与剪切带</text>
+<rect x="932" y="428" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="428" width="102.9" height="16" rx="8" fill="#ea580c" fill-opacity="0.9"/>
+<text x="1042.9" y="441" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#ea580c">1.47x</text>
+<text x="1354" y="440" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2009</text>
+<text x="802" y="478" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">6. 热力学与 GFA</text>
+<rect x="932" y="466" width="280" height="16" rx="8" fill="#f1f5f9"/>
+<rect x="932" y="466" width="102.2" height="16" rx="8" fill="#7c3aed" fill-opacity="0.9"/>
+<text x="1042.2" y="479" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="800" fill="#7c3aed">1.46x</text>
+<text x="1354" y="478" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">中位年 2007</text>
+<rect x="28" y="532" width="1344" height="224" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+<text x="50" y="562" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">2000–2025 六大研究学派论文产出堆叠演化</text>
+<text x="50" y="581" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748b">清晰呈现金属玻璃 25 年范式更迭：经典 GFA/力学/非晶物理奠基 → 2014 年后高熵多主元兴起 → 2018 年后 AI4Science 快速扩张</text>
+<line x1="82" y1="714.0" x2="1338" y2="714.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="74" y="718.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">0</text>
+<line x1="82" y1="676.0" x2="1338" y2="676.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="74" y="680.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">14</text>
+<line x1="82" y1="638.0" x2="1338" y2="638.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="74" y="642.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">28</text>
+<line x1="82" y1="600.0" x2="1338" y2="600.0" stroke="#e2e8f0" stroke-dasharray="2,3"/>
+<text x="74" y="604.0" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">42</text>
+<rect x="90.2" y="700.4" width="31.9" height="13.6" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="90.2" y="692.3" width="31.9" height="8.1" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="90.2" y="681.4" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="90.2" y="673.3" width="31.9" height="8.1" fill="#059669" fill-opacity="0.88"/>
+<text x="106.2" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2000</text>
+<rect x="138.5" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="138.5" y="695.0" width="31.9" height="10.9" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="138.5" y="684.1" width="31.9" height="10.9" fill="#059669" fill-opacity="0.88"/>
+<rect x="186.8" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="186.8" y="700.4" width="31.9" height="5.4" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="186.8" y="692.3" width="31.9" height="8.1" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="186.8" y="667.9" width="31.9" height="24.4" fill="#059669" fill-opacity="0.88"/>
+<text x="202.8" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2002</text>
+<rect x="235.1" y="708.6" width="31.9" height="5.4" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="235.1" y="692.3" width="31.9" height="16.3" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="235.1" y="678.7" width="31.9" height="13.6" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="235.1" y="662.4" width="31.9" height="16.3" fill="#059669" fill-opacity="0.88"/>
+<rect x="283.4" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="283.4" y="689.6" width="31.9" height="16.3" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="283.4" y="684.1" width="31.9" height="5.4" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="283.4" y="659.7" width="31.9" height="24.4" fill="#059669" fill-opacity="0.88"/>
+<text x="299.4" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2004</text>
+<rect x="331.8" y="700.4" width="31.9" height="13.6" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="331.8" y="678.7" width="31.9" height="21.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="331.8" y="665.1" width="31.9" height="13.6" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="331.8" y="640.7" width="31.9" height="24.4" fill="#059669" fill-opacity="0.88"/>
+<rect x="380.1" y="695.0" width="31.9" height="19.0" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="380.1" y="673.3" width="31.9" height="21.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="380.1" y="662.4" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="380.1" y="646.1" width="31.9" height="16.3" fill="#059669" fill-opacity="0.88"/>
+<rect x="380.1" y="643.4" width="31.9" height="2.7" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="380.1" y="640.7" width="31.9" height="2.7" fill="#0891b2" fill-opacity="0.88"/>
+<text x="396.0" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2006</text>
+<rect x="428.4" y="692.3" width="31.9" height="21.7" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="428.4" y="657.0" width="31.9" height="35.3" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="428.4" y="646.1" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="428.4" y="624.4" width="31.9" height="21.7" fill="#059669" fill-opacity="0.88"/>
+<rect x="476.7" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="476.7" y="684.1" width="31.9" height="21.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="476.7" y="670.6" width="31.9" height="13.6" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="476.7" y="646.1" width="31.9" height="24.4" fill="#059669" fill-opacity="0.88"/>
+<rect x="476.7" y="643.4" width="31.9" height="2.7" fill="#0891b2" fill-opacity="0.88"/>
+<text x="492.6" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2008</text>
+<rect x="525.0" y="697.7" width="31.9" height="16.3" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="525.0" y="659.7" width="31.9" height="38.0" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="525.0" y="638.0" width="31.9" height="21.7" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="525.0" y="610.9" width="31.9" height="27.1" fill="#059669" fill-opacity="0.88"/>
+<rect x="573.3" y="692.3" width="31.9" height="21.7" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="573.3" y="662.4" width="31.9" height="29.9" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="573.3" y="651.6" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="573.3" y="619.0" width="31.9" height="32.6" fill="#059669" fill-opacity="0.88"/>
+<text x="589.2" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2010</text>
+<rect x="621.6" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="621.6" y="676.0" width="31.9" height="29.9" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="621.6" y="646.1" width="31.9" height="29.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="621.6" y="605.4" width="31.9" height="40.7" fill="#059669" fill-opacity="0.88"/>
+<rect x="621.6" y="600.0" width="31.9" height="5.4" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="669.9" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="669.9" y="684.1" width="31.9" height="21.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="669.9" y="673.3" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="669.9" y="627.1" width="31.9" height="46.1" fill="#059669" fill-opacity="0.88"/>
+<text x="685.8" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2012</text>
+<rect x="718.2" y="705.9" width="31.9" height="8.1" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="718.2" y="676.0" width="31.9" height="29.9" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="718.2" y="657.0" width="31.9" height="19.0" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="718.2" y="638.0" width="31.9" height="19.0" fill="#059669" fill-opacity="0.88"/>
+<rect x="718.2" y="635.3" width="31.9" height="2.7" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="718.2" y="632.6" width="31.9" height="2.7" fill="#0891b2" fill-opacity="0.88"/>
+<rect x="766.5" y="711.3" width="31.9" height="2.7" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="766.5" y="686.9" width="31.9" height="24.4" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="766.5" y="673.3" width="31.9" height="13.6" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="766.5" y="643.4" width="31.9" height="29.9" fill="#059669" fill-opacity="0.88"/>
+<rect x="766.5" y="638.0" width="31.9" height="5.4" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="766.5" y="635.3" width="31.9" height="2.7" fill="#0891b2" fill-opacity="0.88"/>
+<text x="782.5" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2014</text>
+<rect x="814.8" y="692.3" width="31.9" height="21.7" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="814.8" y="689.6" width="31.9" height="2.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="814.8" y="670.6" width="31.9" height="19.0" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="814.8" y="651.6" width="31.9" height="19.0" fill="#059669" fill-opacity="0.88"/>
+<rect x="814.8" y="638.0" width="31.9" height="13.6" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="863.1" y="697.7" width="31.9" height="16.3" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="863.1" y="676.0" width="31.9" height="21.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="863.1" y="654.3" width="31.9" height="21.7" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="863.1" y="627.1" width="31.9" height="27.1" fill="#059669" fill-opacity="0.88"/>
+<rect x="863.1" y="608.1" width="31.9" height="19.0" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="863.1" y="600.0" width="31.9" height="8.1" fill="#0891b2" fill-opacity="0.88"/>
+<text x="879.1" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2016</text>
+<rect x="911.4" y="703.1" width="31.9" height="10.9" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="911.4" y="700.4" width="31.9" height="2.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="911.4" y="681.4" width="31.9" height="19.0" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="911.4" y="646.1" width="31.9" height="35.3" fill="#059669" fill-opacity="0.88"/>
+<rect x="911.4" y="640.7" width="31.9" height="5.4" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="911.4" y="632.6" width="31.9" height="8.1" fill="#0891b2" fill-opacity="0.88"/>
+<rect x="959.8" y="703.1" width="31.9" height="10.9" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="959.8" y="689.6" width="31.9" height="13.6" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="959.8" y="673.3" width="31.9" height="16.3" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="959.8" y="632.6" width="31.9" height="40.7" fill="#059669" fill-opacity="0.88"/>
+<rect x="959.8" y="621.7" width="31.9" height="10.9" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="959.8" y="610.9" width="31.9" height="10.9" fill="#0891b2" fill-opacity="0.88"/>
+<text x="975.7" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2018</text>
+<rect x="1008.1" y="700.4" width="31.9" height="13.6" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1008.1" y="692.3" width="31.9" height="8.1" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1008.1" y="676.0" width="31.9" height="16.3" fill="#059669" fill-opacity="0.88"/>
+<rect x="1008.1" y="665.1" width="31.9" height="10.9" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="1008.1" y="640.7" width="31.9" height="24.4" fill="#0891b2" fill-opacity="0.88"/>
+<rect x="1056.4" y="708.6" width="31.9" height="5.4" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="1056.4" y="703.1" width="31.9" height="5.4" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1056.4" y="692.3" width="31.9" height="10.9" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1056.4" y="654.3" width="31.9" height="38.0" fill="#059669" fill-opacity="0.88"/>
+<rect x="1056.4" y="629.9" width="31.9" height="24.4" fill="#0891b2" fill-opacity="0.88"/>
+<text x="1072.3" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2020</text>
+<rect x="1104.7" y="711.3" width="31.9" height="2.7" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="1104.7" y="700.4" width="31.9" height="10.9" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1104.7" y="697.7" width="31.9" height="2.7" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1104.7" y="676.0" width="31.9" height="21.7" fill="#059669" fill-opacity="0.88"/>
+<rect x="1104.7" y="670.6" width="31.9" height="5.4" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="1104.7" y="654.3" width="31.9" height="16.3" fill="#0891b2" fill-opacity="0.88"/>
+<rect x="1153.0" y="708.6" width="31.9" height="5.4" fill="#7c3aed" fill-opacity="0.88"/>
+<rect x="1153.0" y="700.4" width="31.9" height="8.1" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1153.0" y="692.3" width="31.9" height="8.1" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1153.0" y="684.1" width="31.9" height="8.1" fill="#059669" fill-opacity="0.88"/>
+<rect x="1153.0" y="681.4" width="31.9" height="2.7" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="1153.0" y="667.9" width="31.9" height="13.6" fill="#0891b2" fill-opacity="0.88"/>
+<text x="1168.9" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2022</text>
+<rect x="1201.3" y="705.9" width="31.9" height="8.1" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1201.3" y="700.4" width="31.9" height="5.4" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1201.3" y="662.4" width="31.9" height="38.0" fill="#059669" fill-opacity="0.88"/>
+<rect x="1201.3" y="654.3" width="31.9" height="8.1" fill="#0891b2" fill-opacity="0.88"/>
+<rect x="1249.6" y="711.3" width="31.9" height="2.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1249.6" y="689.6" width="31.9" height="21.7" fill="#059669" fill-opacity="0.88"/>
+<rect x="1249.6" y="678.7" width="31.9" height="10.9" fill="#dc2626" fill-opacity="0.88"/>
+<rect x="1249.6" y="670.6" width="31.9" height="8.1" fill="#0891b2" fill-opacity="0.88"/>
+<text x="1265.5" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2024</text>
+<rect x="1297.9" y="711.3" width="31.9" height="2.7" fill="#ea580c" fill-opacity="0.88"/>
+<rect x="1297.9" y="700.4" width="31.9" height="10.9" fill="#059669" fill-opacity="0.88"/>
+<rect x="1297.9" y="697.7" width="31.9" height="2.7" fill="#0891b2" fill-opacity="0.88"/>
+<text x="1313.8" y="730" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">2025</text>
+<rect x="692" y="548" width="10" height="10" rx="2" fill="#7c3aed"/>
+<text x="706" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">热力学与 GFA</text>
+<rect x="800" y="548" width="10" height="10" rx="2" fill="#ea580c"/>
+<text x="814" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">力学与剪切带</text>
+<rect x="888" y="548" width="10" height="10" rx="2" fill="#2563eb"/>
+<text x="902" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">非晶物理与弛豫</text>
+<rect x="986" y="548" width="10" height="10" rx="2" fill="#059669"/>
+<text x="1000" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">BMG 成分与制备</text>
+<rect x="1104" y="548" width="10" height="10" rx="2" fill="#dc2626"/>
+<text x="1118" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">高熵与多主元非晶</text>
+<rect x="1212" y="548" width="10" height="10" rx="2" fill="#0891b2"/>
+<text x="1226" y="557" font-family="'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#334155">AI4Science 学派</text>
+</svg>

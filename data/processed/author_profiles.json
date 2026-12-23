@@ -1,0 +1,5006 @@
+{
+  "fetchedAt": "2026-12-23T01:55:46.182Z",
+  "count": 40,
+  "authors": [
+    {
+      "name": "A. L. Greer",
+      "localPapers": 40,
+      "firstCount": 15,
+      "corrCount": 34,
+      "role": "both",
+      "degree": 97,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 26,
+        "力学行为与剪切带机制": 16,
+        "非晶物理与弛豫动力学": 9,
+        "热力学与玻璃形成能力（GFA）": 10
+      },
+      "domainCount": 4,
+      "minYear": 1979,
+      "maxYear": 2022,
+      "institution": "University of Cambridge",
+      "countryCode": "GB",
+      "openalex": {
+        "openalex_id": "A5040073914",
+        "openalex_url": "https://openalex.org/A5040073914",
+        "display_name": "Alan Lindsay Greer",
+        "orcid": "https://orcid.org/0000-0001-7360-5439",
+        "works_count": 569,
+        "cited_by_count": 37617,
+        "h_index": 79,
+        "i10_index": 328,
+        "mean_citedness_2yr": 5.47,
+        "institution": "University of Cambridge",
+        "country_code": "GB",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Solidification and crystal growth phenomena",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Quasicrystal Structures and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 13,
+            "oa_works_count": 5,
+            "cited_by_count": 1178
+          },
+          {
+            "year": 2013,
+            "works_count": 17,
+            "oa_works_count": 8,
+            "cited_by_count": 1263
+          },
+          {
+            "year": 2014,
+            "works_count": 6,
+            "oa_works_count": 0,
+            "cited_by_count": 1476
+          },
+          {
+            "year": 2015,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 1665
+          },
+          {
+            "year": 2016,
+            "works_count": 18,
+            "oa_works_count": 9,
+            "cited_by_count": 1732
+          },
+          {
+            "year": 2017,
+            "works_count": 7,
+            "oa_works_count": 5,
+            "cited_by_count": 1797
+          },
+          {
+            "year": 2018,
+            "works_count": 9,
+            "oa_works_count": 6,
+            "cited_by_count": 1768
+          },
+          {
+            "year": 2019,
+            "works_count": 15,
+            "oa_works_count": 13,
+            "cited_by_count": 1971
+          },
+          {
+            "year": 2020,
+            "works_count": 23,
+            "oa_works_count": 17,
+            "cited_by_count": 2066
+          },
+          {
+            "year": 2021,
+            "works_count": 13,
+            "oa_works_count": 9,
+            "cited_by_count": 2046
+          },
+          {
+            "year": 2022,
+            "works_count": 11,
+            "oa_works_count": 8,
+            "cited_by_count": 2134
+          },
+          {
+            "year": 2023,
+            "works_count": 9,
+            "oa_works_count": 9,
+            "cited_by_count": 1921
+          },
+          {
+            "year": 2024,
+            "works_count": 6,
+            "oa_works_count": 6,
+            "cited_by_count": 2000
+          },
+          {
+            "year": 2025,
+            "works_count": 12,
+            "oa_works_count": 9,
+            "cited_by_count": 2038
+          }
+        ]
+      }
+    },
+    {
+      "name": "M. D. Ediger",
+      "localPapers": 37,
+      "firstCount": 9,
+      "corrCount": 34,
+      "role": "both",
+      "degree": 101,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 20,
+        "热力学与玻璃形成能力（GFA）": 6,
+        "大块金属玻璃成分与制备": 15,
+        "力学行为与剪切带机制": 4,
+        "AI4Science": 1
+      },
+      "domainCount": 5,
+      "minYear": 1993,
+      "maxYear": 2020,
+      "institution": "University of Wisconsin–Madison",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5013003564",
+        "openalex_url": "https://openalex.org/A5013003564",
+        "display_name": "Mark D. Ediger",
+        "orcid": "https://orcid.org/0000-0003-4715-8473",
+        "works_count": 435,
+        "cited_by_count": 25153,
+        "h_index": 77,
+        "i10_index": 245,
+        "mean_citedness_2yr": 2.48,
+        "institution": "University of Wisconsin–Madison",
+        "country_code": "US",
+        "top_topics": [
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Rheology and Fluid Dynamics Studies",
+          "Metallic Glasses and Amorphous Alloys",
+          "Polymer crystallization and properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 17,
+            "oa_works_count": 1,
+            "cited_by_count": 883
+          },
+          {
+            "year": 2013,
+            "works_count": 11,
+            "oa_works_count": 5,
+            "cited_by_count": 870
+          },
+          {
+            "year": 2014,
+            "works_count": 11,
+            "oa_works_count": 3,
+            "cited_by_count": 997
+          },
+          {
+            "year": 2015,
+            "works_count": 28,
+            "oa_works_count": 10,
+            "cited_by_count": 1203
+          },
+          {
+            "year": 2016,
+            "works_count": 21,
+            "oa_works_count": 8,
+            "cited_by_count": 1332
+          },
+          {
+            "year": 2017,
+            "works_count": 23,
+            "oa_works_count": 11,
+            "cited_by_count": 1474
+          },
+          {
+            "year": 2018,
+            "works_count": 14,
+            "oa_works_count": 1,
+            "cited_by_count": 1150
+          },
+          {
+            "year": 2019,
+            "works_count": 15,
+            "oa_works_count": 4,
+            "cited_by_count": 1290
+          },
+          {
+            "year": 2020,
+            "works_count": 19,
+            "oa_works_count": 9,
+            "cited_by_count": 1158
+          },
+          {
+            "year": 2021,
+            "works_count": 11,
+            "oa_works_count": 4,
+            "cited_by_count": 1201
+          },
+          {
+            "year": 2022,
+            "works_count": 11,
+            "oa_works_count": 8,
+            "cited_by_count": 1218
+          },
+          {
+            "year": 2023,
+            "works_count": 9,
+            "oa_works_count": 8,
+            "cited_by_count": 1027
+          },
+          {
+            "year": 2024,
+            "works_count": 14,
+            "oa_works_count": 12,
+            "cited_by_count": 1204
+          },
+          {
+            "year": 2025,
+            "works_count": 7,
+            "oa_works_count": 4,
+            "cited_by_count": 1141
+          }
+        ]
+      }
+    },
+    {
+      "name": "W. H. Wang",
+      "localPapers": 38,
+      "firstCount": 5,
+      "corrCount": 36,
+      "role": "both",
+      "degree": 98,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 26,
+        "力学行为与剪切带机制": 6,
+        "热力学与玻璃形成能力（GFA）": 5,
+        "AI4Science": 1,
+        "非晶物理与弛豫动力学": 12
+      },
+      "domainCount": 5,
+      "minYear": 2000,
+      "maxYear": 2026,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5111852354",
+        "openalex_url": "https://openalex.org/A5111852354",
+        "display_name": "Wei Hua Wang",
+        "orcid": null,
+        "works_count": 132,
+        "cited_by_count": 8615,
+        "h_index": 37,
+        "i10_index": 79,
+        "mean_citedness_2yr": 28.33,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Glass properties and applications",
+          "Material Dynamics and Properties",
+          "Microstructure and mechanical properties",
+          "Quasicrystal Structures and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 9,
+            "oa_works_count": 2,
+            "cited_by_count": 329
+          },
+          {
+            "year": 2013,
+            "works_count": 9,
+            "oa_works_count": 2,
+            "cited_by_count": 379
+          },
+          {
+            "year": 2014,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 405
+          },
+          {
+            "year": 2015,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 394
+          },
+          {
+            "year": 2016,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 411
+          },
+          {
+            "year": 2017,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 454
+          },
+          {
+            "year": 2018,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 357
+          },
+          {
+            "year": 2019,
+            "works_count": 4,
+            "oa_works_count": 0,
+            "cited_by_count": 414
+          },
+          {
+            "year": 2020,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 438
+          },
+          {
+            "year": 2021,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 474
+          },
+          {
+            "year": 2022,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 483
+          },
+          {
+            "year": 2023,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 438
+          },
+          {
+            "year": 2024,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 447
+          },
+          {
+            "year": 2025,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 560
+          }
+        ]
+      }
+    },
+    {
+      "name": "Z. P. Lu",
+      "localPapers": 42,
+      "firstCount": 5,
+      "corrCount": 38,
+      "role": "both",
+      "degree": 82,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 38,
+        "热力学与玻璃形成能力（GFA）": 19,
+        "非晶物理与弛豫动力学": 2,
+        "力学行为与剪切带机制": 14,
+        "AI4Science": 1
+      },
+      "domainCount": 5,
+      "minYear": 2002,
+      "maxYear": 2024,
+      "institution": "Henan Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5078657592",
+        "openalex_url": "https://openalex.org/A5078657592",
+        "display_name": "Zhaoping Lü",
+        "orcid": "https://orcid.org/0000-0003-1463-8948",
+        "works_count": 304,
+        "cited_by_count": 30437,
+        "h_index": 78,
+        "i10_index": 234,
+        "mean_citedness_2yr": 11.15,
+        "institution": "Henan Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "High Entropy Alloys Studies",
+          "Metallic Glasses and Amorphous Alloys",
+          "Microstructure and mechanical properties",
+          "Intermetallics and Advanced Alloy Properties",
+          "Material Dynamics and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 6,
+            "oa_works_count": 0,
+            "cited_by_count": 153
+          },
+          {
+            "year": 2013,
+            "works_count": 10,
+            "oa_works_count": 2,
+            "cited_by_count": 207
+          },
+          {
+            "year": 2014,
+            "works_count": 10,
+            "oa_works_count": 3,
+            "cited_by_count": 259
+          },
+          {
+            "year": 2015,
+            "works_count": 9,
+            "oa_works_count": 4,
+            "cited_by_count": 400
+          },
+          {
+            "year": 2016,
+            "works_count": 20,
+            "oa_works_count": 10,
+            "cited_by_count": 535
+          },
+          {
+            "year": 2017,
+            "works_count": 14,
+            "oa_works_count": 7,
+            "cited_by_count": 832
+          },
+          {
+            "year": 2018,
+            "works_count": 32,
+            "oa_works_count": 15,
+            "cited_by_count": 1281
+          },
+          {
+            "year": 2019,
+            "works_count": 21,
+            "oa_works_count": 8,
+            "cited_by_count": 1648
+          },
+          {
+            "year": 2020,
+            "works_count": 15,
+            "oa_works_count": 6,
+            "cited_by_count": 2083
+          },
+          {
+            "year": 2021,
+            "works_count": 17,
+            "oa_works_count": 9,
+            "cited_by_count": 2573
+          },
+          {
+            "year": 2022,
+            "works_count": 22,
+            "oa_works_count": 5,
+            "cited_by_count": 3272
+          },
+          {
+            "year": 2023,
+            "works_count": 18,
+            "oa_works_count": 6,
+            "cited_by_count": 3347
+          },
+          {
+            "year": 2024,
+            "works_count": 29,
+            "oa_works_count": 13,
+            "cited_by_count": 4049
+          },
+          {
+            "year": 2025,
+            "works_count": 25,
+            "oa_works_count": 11,
+            "cited_by_count": 4809
+          }
+        ]
+      }
+    },
+    {
+      "name": "J. C. Mauro",
+      "localPapers": 39,
+      "firstCount": 16,
+      "corrCount": 32,
+      "role": "both",
+      "degree": 86,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 15,
+        "大块金属玻璃成分与制备": 32,
+        "力学行为与剪切带机制": 1,
+        "热力学与玻璃形成能力（GFA）": 3
+      },
+      "domainCount": 4,
+      "minYear": 2007,
+      "maxYear": 2024,
+      "institution": "Pennsylvania State University",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5039807477",
+        "openalex_url": "https://openalex.org/A5039807477",
+        "display_name": "John C. Mauro",
+        "orcid": "https://orcid.org/0000-0002-4319-3530",
+        "works_count": 619,
+        "cited_by_count": 20616,
+        "h_index": 69,
+        "i10_index": 313,
+        "mean_citedness_2yr": 6.94,
+        "institution": "Pennsylvania State University",
+        "country_code": "US",
+        "top_topics": [
+          "Glass properties and applications",
+          "Material Dynamics and Properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "Phase-change materials and chalcogenides",
+          "High-pressure geophysics and materials"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 26,
+            "oa_works_count": 6,
+            "cited_by_count": 446
+          },
+          {
+            "year": 2013,
+            "works_count": 24,
+            "oa_works_count": 2,
+            "cited_by_count": 440
+          },
+          {
+            "year": 2014,
+            "works_count": 28,
+            "oa_works_count": 11,
+            "cited_by_count": 708
+          },
+          {
+            "year": 2015,
+            "works_count": 15,
+            "oa_works_count": 5,
+            "cited_by_count": 519
+          },
+          {
+            "year": 2016,
+            "works_count": 26,
+            "oa_works_count": 12,
+            "cited_by_count": 795
+          },
+          {
+            "year": 2017,
+            "works_count": 34,
+            "oa_works_count": 14,
+            "cited_by_count": 862
+          },
+          {
+            "year": 2018,
+            "works_count": 36,
+            "oa_works_count": 17,
+            "cited_by_count": 971
+          },
+          {
+            "year": 2019,
+            "works_count": 73,
+            "oa_works_count": 19,
+            "cited_by_count": 1384
+          },
+          {
+            "year": 2020,
+            "works_count": 32,
+            "oa_works_count": 10,
+            "cited_by_count": 1344
+          },
+          {
+            "year": 2021,
+            "works_count": 52,
+            "oa_works_count": 9,
+            "cited_by_count": 1724
+          },
+          {
+            "year": 2022,
+            "works_count": 28,
+            "oa_works_count": 9,
+            "cited_by_count": 1841
+          },
+          {
+            "year": 2023,
+            "works_count": 28,
+            "oa_works_count": 23,
+            "cited_by_count": 1681
+          },
+          {
+            "year": 2024,
+            "works_count": 24,
+            "oa_works_count": 21,
+            "cited_by_count": 1948
+          },
+          {
+            "year": 2025,
+            "works_count": 34,
+            "oa_works_count": 30,
+            "cited_by_count": 2282
+          }
+        ]
+      }
+    },
+    {
+      "name": "W. L. Johnson",
+      "localPapers": 35,
+      "firstCount": 12,
+      "corrCount": 32,
+      "role": "both",
+      "degree": 85,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 35,
+        "力学行为与剪切带机制": 9,
+        "热力学与玻璃形成能力（GFA）": 9,
+        "非晶物理与弛豫动力学": 7
+      },
+      "domainCount": 4,
+      "minYear": 1983,
+      "maxYear": 2016,
+      "institution": "California Institute of Technology",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5063628099",
+        "openalex_url": "https://openalex.org/A5063628099",
+        "display_name": "William L. Johnson",
+        "orcid": "https://orcid.org/0000-0003-2616-2553",
+        "works_count": 478,
+        "cited_by_count": 45161,
+        "h_index": 100,
+        "i10_index": 314,
+        "mean_citedness_2yr": 4,
+        "institution": "California Institute of Technology",
+        "country_code": "US",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Quasicrystal Structures and Properties",
+          "Glass properties and applications",
+          "Microstructure and mechanical properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 6,
+            "oa_works_count": 3,
+            "cited_by_count": 1577
+          },
+          {
+            "year": 2013,
+            "works_count": 7,
+            "oa_works_count": 3,
+            "cited_by_count": 1818
+          },
+          {
+            "year": 2014,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 1706
+          },
+          {
+            "year": 2015,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 1956
+          },
+          {
+            "year": 2016,
+            "works_count": 7,
+            "oa_works_count": 6,
+            "cited_by_count": 1714
+          },
+          {
+            "year": 2017,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 1828
+          },
+          {
+            "year": 2018,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 1668
+          },
+          {
+            "year": 2019,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 1543
+          },
+          {
+            "year": 2020,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 1678
+          },
+          {
+            "year": 2021,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 1412
+          },
+          {
+            "year": 2022,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 1323
+          },
+          {
+            "year": 2023,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 1115
+          },
+          {
+            "year": 2024,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 1126
+          },
+          {
+            "year": 2025,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 1039
+          }
+        ]
+      }
+    },
+    {
+      "name": "Rampi Ramprasad",
+      "localPapers": 34,
+      "firstCount": 1,
+      "corrCount": 34,
+      "role": "both",
+      "degree": 75,
+      "primaryDomain": "AI4Science",
+      "domainCounts": {
+        "AI4Science": 13,
+        "AI4Science（机器学习/高通量）": 9,
+        "大块金属玻璃成分与制备": 11,
+        "非晶物理与弛豫动力学": 4
+      },
+      "domainCount": 4,
+      "minYear": 2014,
+      "maxYear": 2026,
+      "institution": "Georgia Institute of Technology",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5031952600",
+        "openalex_url": "https://openalex.org/A5031952600",
+        "display_name": "Rampi Ramprasad",
+        "orcid": "https://orcid.org/0000-0003-4630-1565",
+        "works_count": 433,
+        "cited_by_count": 26382,
+        "h_index": 79,
+        "i10_index": 271,
+        "mean_citedness_2yr": 19.56,
+        "institution": "Georgia Institute of Technology",
+        "country_code": "US",
+        "top_topics": [
+          "Machine Learning in Materials Science",
+          "Dielectric materials and actuators",
+          "Advanced Chemical Physics Studies",
+          "High voltage insulation and dielectric phenomena",
+          "Computational Drug Discovery Methods"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 22,
+            "oa_works_count": 4,
+            "cited_by_count": 252
+          },
+          {
+            "year": 2013,
+            "works_count": 20,
+            "oa_works_count": 0,
+            "cited_by_count": 261
+          },
+          {
+            "year": 2014,
+            "works_count": 20,
+            "oa_works_count": 6,
+            "cited_by_count": 273
+          },
+          {
+            "year": 2015,
+            "works_count": 13,
+            "oa_works_count": 4,
+            "cited_by_count": 342
+          },
+          {
+            "year": 2016,
+            "works_count": 25,
+            "oa_works_count": 6,
+            "cited_by_count": 497
+          },
+          {
+            "year": 2017,
+            "works_count": 18,
+            "oa_works_count": 12,
+            "cited_by_count": 809
+          },
+          {
+            "year": 2018,
+            "works_count": 8,
+            "oa_works_count": 2,
+            "cited_by_count": 987
+          },
+          {
+            "year": 2019,
+            "works_count": 35,
+            "oa_works_count": 7,
+            "cited_by_count": 1316
+          },
+          {
+            "year": 2020,
+            "works_count": 38,
+            "oa_works_count": 15,
+            "cited_by_count": 1922
+          },
+          {
+            "year": 2021,
+            "works_count": 21,
+            "oa_works_count": 7,
+            "cited_by_count": 2106
+          },
+          {
+            "year": 2022,
+            "works_count": 17,
+            "oa_works_count": 6,
+            "cited_by_count": 2180
+          },
+          {
+            "year": 2023,
+            "works_count": 22,
+            "oa_works_count": 19,
+            "cited_by_count": 2572
+          },
+          {
+            "year": 2024,
+            "works_count": 23,
+            "oa_works_count": 20,
+            "cited_by_count": 2772
+          },
+          {
+            "year": 2025,
+            "works_count": 27,
+            "oa_works_count": 24,
+            "cited_by_count": 3986
+          }
+        ]
+      }
+    },
+    {
+      "name": "Akihisa Inoue",
+      "localPapers": 49,
+      "firstCount": 36,
+      "corrCount": 21,
+      "role": "both",
+      "degree": 43,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 12,
+        "大块金属玻璃成分与制备": 48,
+        "力学行为与剪切带机制": 22,
+        "热力学与玻璃形成能力（GFA）": 7
+      },
+      "domainCount": 4,
+      "minYear": 1987,
+      "maxYear": 2019,
+      "institution": "Dalian University of Technology",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5101454429",
+        "openalex_url": "https://openalex.org/A5101454429",
+        "display_name": "Akihisa Inoue",
+        "orcid": "https://orcid.org/0000-0002-1054-8649",
+        "works_count": 3822,
+        "cited_by_count": 130421,
+        "h_index": 151,
+        "i10_index": 1823,
+        "mean_citedness_2yr": 7.88,
+        "institution": "Dalian University of Technology",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Quasicrystal Structures and Properties",
+          "Metallurgical and Alloy Processes",
+          "Magnetic Properties and Applications",
+          "Microstructure and mechanical properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 52,
+            "oa_works_count": 8,
+            "cited_by_count": 4771
+          },
+          {
+            "year": 2013,
+            "works_count": 23,
+            "oa_works_count": 8,
+            "cited_by_count": 5170
+          },
+          {
+            "year": 2014,
+            "works_count": 17,
+            "oa_works_count": 3,
+            "cited_by_count": 4935
+          },
+          {
+            "year": 2015,
+            "works_count": 23,
+            "oa_works_count": 5,
+            "cited_by_count": 5073
+          },
+          {
+            "year": 2016,
+            "works_count": 19,
+            "oa_works_count": 4,
+            "cited_by_count": 4808
+          },
+          {
+            "year": 2017,
+            "works_count": 16,
+            "oa_works_count": 3,
+            "cited_by_count": 4839
+          },
+          {
+            "year": 2018,
+            "works_count": 17,
+            "oa_works_count": 5,
+            "cited_by_count": 4582
+          },
+          {
+            "year": 2019,
+            "works_count": 17,
+            "oa_works_count": 6,
+            "cited_by_count": 5202
+          },
+          {
+            "year": 2020,
+            "works_count": 20,
+            "oa_works_count": 8,
+            "cited_by_count": 4866
+          },
+          {
+            "year": 2021,
+            "works_count": 14,
+            "oa_works_count": 4,
+            "cited_by_count": 4878
+          },
+          {
+            "year": 2022,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 4952
+          },
+          {
+            "year": 2023,
+            "works_count": 12,
+            "oa_works_count": 3,
+            "cited_by_count": 4579
+          },
+          {
+            "year": 2024,
+            "works_count": 5,
+            "oa_works_count": 3,
+            "cited_by_count": 4254
+          },
+          {
+            "year": 2025,
+            "works_count": 12,
+            "oa_works_count": 3,
+            "cited_by_count": 4636
+          }
+        ]
+      }
+    },
+    {
+      "name": "Evan Ma",
+      "localPapers": 47,
+      "firstCount": 6,
+      "corrCount": 45,
+      "role": "both",
+      "degree": 35,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 8,
+        "大块金属玻璃成分与制备": 36,
+        "力学行为与剪切带机制": 17,
+        "热力学与玻璃形成能力（GFA）": 4,
+        "AI4Science": 1
+      },
+      "domainCount": 5,
+      "minYear": 2001,
+      "maxYear": 2025,
+      "institution": "Xi'an Jiaotong University",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5068327424",
+        "openalex_url": "https://openalex.org/A5068327424",
+        "display_name": "Evan Ma",
+        "orcid": "https://orcid.org/0000-0002-7468-4340",
+        "works_count": 570,
+        "cited_by_count": 68424,
+        "h_index": 130,
+        "i10_index": 399,
+        "mean_citedness_2yr": 19.68,
+        "institution": "Xi'an Jiaotong University",
+        "country_code": "CN",
+        "top_topics": [
+          "Microstructure and mechanical properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "High Entropy Alloys Studies",
+          "Material Dynamics and Properties",
+          "Fusion materials and technologies"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 22,
+            "oa_works_count": 4,
+            "cited_by_count": 2054
+          },
+          {
+            "year": 2013,
+            "works_count": 12,
+            "oa_works_count": 6,
+            "cited_by_count": 2089
+          },
+          {
+            "year": 2014,
+            "works_count": 13,
+            "oa_works_count": 8,
+            "cited_by_count": 2535
+          },
+          {
+            "year": 2015,
+            "works_count": 19,
+            "oa_works_count": 12,
+            "cited_by_count": 2828
+          },
+          {
+            "year": 2016,
+            "works_count": 18,
+            "oa_works_count": 12,
+            "cited_by_count": 2829
+          },
+          {
+            "year": 2017,
+            "works_count": 13,
+            "oa_works_count": 10,
+            "cited_by_count": 3318
+          },
+          {
+            "year": 2018,
+            "works_count": 15,
+            "oa_works_count": 8,
+            "cited_by_count": 3492
+          },
+          {
+            "year": 2019,
+            "works_count": 18,
+            "oa_works_count": 10,
+            "cited_by_count": 3468
+          },
+          {
+            "year": 2020,
+            "works_count": 11,
+            "oa_works_count": 10,
+            "cited_by_count": 3853
+          },
+          {
+            "year": 2021,
+            "works_count": 20,
+            "oa_works_count": 9,
+            "cited_by_count": 4109
+          },
+          {
+            "year": 2022,
+            "works_count": 28,
+            "oa_works_count": 17,
+            "cited_by_count": 4618
+          },
+          {
+            "year": 2023,
+            "works_count": 26,
+            "oa_works_count": 22,
+            "cited_by_count": 4624
+          },
+          {
+            "year": 2024,
+            "works_count": 18,
+            "oa_works_count": 11,
+            "cited_by_count": 5193
+          },
+          {
+            "year": 2025,
+            "works_count": 33,
+            "oa_works_count": 21,
+            "cited_by_count": 5749
+          }
+        ]
+      }
+    },
+    {
+      "name": "H. Y. Bai",
+      "localPapers": 23,
+      "firstCount": 0,
+      "corrCount": 23,
+      "role": "corr",
+      "degree": 77,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 6,
+        "力学行为与剪切带机制": 5,
+        "大块金属玻璃成分与制备": 16,
+        "热力学与玻璃形成能力（GFA）": 4
+      },
+      "domainCount": 4,
+      "minYear": 2004,
+      "maxYear": 2024,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5053984770",
+        "openalex_url": "https://openalex.org/A5053984770",
+        "display_name": "H. Y. Bai",
+        "orcid": "https://orcid.org/0000-0001-7687-7624",
+        "works_count": 267,
+        "cited_by_count": 11755,
+        "h_index": 54,
+        "i10_index": 193,
+        "mean_citedness_2yr": 9.96,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Phase-change materials and chalcogenides",
+          "Microstructure and mechanical properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 7,
+            "oa_works_count": 1,
+            "cited_by_count": 187
+          },
+          {
+            "year": 2013,
+            "works_count": 6,
+            "oa_works_count": 1,
+            "cited_by_count": 271
+          },
+          {
+            "year": 2014,
+            "works_count": 13,
+            "oa_works_count": 3,
+            "cited_by_count": 341
+          },
+          {
+            "year": 2015,
+            "works_count": 11,
+            "oa_works_count": 2,
+            "cited_by_count": 399
+          },
+          {
+            "year": 2016,
+            "works_count": 20,
+            "oa_works_count": 5,
+            "cited_by_count": 563
+          },
+          {
+            "year": 2017,
+            "works_count": 21,
+            "oa_works_count": 5,
+            "cited_by_count": 705
+          },
+          {
+            "year": 2018,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 635
+          },
+          {
+            "year": 2019,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 659
+          },
+          {
+            "year": 2020,
+            "works_count": 12,
+            "oa_works_count": 4,
+            "cited_by_count": 718
+          },
+          {
+            "year": 2021,
+            "works_count": 15,
+            "oa_works_count": 8,
+            "cited_by_count": 825
+          },
+          {
+            "year": 2022,
+            "works_count": 16,
+            "oa_works_count": 4,
+            "cited_by_count": 897
+          },
+          {
+            "year": 2023,
+            "works_count": 12,
+            "oa_works_count": 7,
+            "cited_by_count": 847
+          },
+          {
+            "year": 2024,
+            "works_count": 13,
+            "oa_works_count": 6,
+            "cited_by_count": 1087
+          },
+          {
+            "year": 2025,
+            "works_count": 14,
+            "oa_works_count": 8,
+            "cited_by_count": 1381
+          }
+        ]
+      }
+    },
+    {
+      "name": "R. Busch",
+      "localPapers": 22,
+      "firstCount": 10,
+      "corrCount": 17,
+      "role": "both",
+      "degree": 67,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 19,
+        "大块金属玻璃成分与制备": 23,
+        "热力学与玻璃形成能力（GFA）": 16
+      },
+      "domainCount": 3,
+      "minYear": 1995,
+      "maxYear": 2017,
+      "institution": "Technische Universität Berlin",
+      "countryCode": "DE",
+      "openalex": {
+        "openalex_id": "A5072342587",
+        "openalex_url": "https://openalex.org/A5072342587",
+        "display_name": "Ralf Busch",
+        "orcid": "https://orcid.org/0000-0002-1696-271X",
+        "works_count": 285,
+        "cited_by_count": 11534,
+        "h_index": 56,
+        "i10_index": 149,
+        "mean_citedness_2yr": 2.98,
+        "institution": "Technische Universität Berlin",
+        "country_code": "DE",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Quasicrystal Structures and Properties",
+          "Additive Manufacturing Materials and Processes"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 5,
+            "oa_works_count": 0,
+            "cited_by_count": 259
+          },
+          {
+            "year": 2013,
+            "works_count": 9,
+            "oa_works_count": 2,
+            "cited_by_count": 352
+          },
+          {
+            "year": 2014,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 318
+          },
+          {
+            "year": 2015,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 340
+          },
+          {
+            "year": 2016,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 325
+          },
+          {
+            "year": 2017,
+            "works_count": 12,
+            "oa_works_count": 12,
+            "cited_by_count": 544
+          },
+          {
+            "year": 2018,
+            "works_count": 11,
+            "oa_works_count": 9,
+            "cited_by_count": 429
+          },
+          {
+            "year": 2019,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 477
+          },
+          {
+            "year": 2020,
+            "works_count": 12,
+            "oa_works_count": 12,
+            "cited_by_count": 620
+          },
+          {
+            "year": 2021,
+            "works_count": 10,
+            "oa_works_count": 9,
+            "cited_by_count": 621
+          },
+          {
+            "year": 2022,
+            "works_count": 11,
+            "oa_works_count": 9,
+            "cited_by_count": 533
+          },
+          {
+            "year": 2023,
+            "works_count": 15,
+            "oa_works_count": 12,
+            "cited_by_count": 554
+          },
+          {
+            "year": 2024,
+            "works_count": 31,
+            "oa_works_count": 17,
+            "cited_by_count": 790
+          },
+          {
+            "year": 2025,
+            "works_count": 18,
+            "oa_works_count": 14,
+            "cited_by_count": 746
+          }
+        ]
+      }
+    },
+    {
+      "name": "Yuan Wu",
+      "localPapers": 16,
+      "firstCount": 11,
+      "corrCount": 5,
+      "role": "both",
+      "degree": 76,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 13,
+        "力学行为与剪切带机制": 9,
+        "热力学与玻璃形成能力（GFA）": 4,
+        "非晶物理与弛豫动力学": 1
+      },
+      "domainCount": 4,
+      "minYear": 2009,
+      "maxYear": 2024,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5076943390",
+        "openalex_url": "https://openalex.org/A5076943390",
+        "display_name": "Yuan Wu",
+        "orcid": "https://orcid.org/0000-0001-7857-0247",
+        "works_count": 295,
+        "cited_by_count": 20249,
+        "h_index": 66,
+        "i10_index": 205,
+        "mean_citedness_2yr": 13.92,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "High Entropy Alloys Studies",
+          "Metallic Glasses and Amorphous Alloys",
+          "Microstructure and mechanical properties",
+          "Intermetallics and Advanced Alloy Properties",
+          "Microstructure and Mechanical Properties of Steels"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 7,
+            "oa_works_count": 1,
+            "cited_by_count": 107
+          },
+          {
+            "year": 2013,
+            "works_count": 16,
+            "oa_works_count": 4,
+            "cited_by_count": 167
+          },
+          {
+            "year": 2014,
+            "works_count": 8,
+            "oa_works_count": 2,
+            "cited_by_count": 221
+          },
+          {
+            "year": 2015,
+            "works_count": 7,
+            "oa_works_count": 2,
+            "cited_by_count": 294
+          },
+          {
+            "year": 2016,
+            "works_count": 12,
+            "oa_works_count": 4,
+            "cited_by_count": 314
+          },
+          {
+            "year": 2017,
+            "works_count": 12,
+            "oa_works_count": 2,
+            "cited_by_count": 530
+          },
+          {
+            "year": 2018,
+            "works_count": 18,
+            "oa_works_count": 8,
+            "cited_by_count": 752
+          },
+          {
+            "year": 2019,
+            "works_count": 17,
+            "oa_works_count": 6,
+            "cited_by_count": 998
+          },
+          {
+            "year": 2020,
+            "works_count": 19,
+            "oa_works_count": 9,
+            "cited_by_count": 1298
+          },
+          {
+            "year": 2021,
+            "works_count": 23,
+            "oa_works_count": 9,
+            "cited_by_count": 1668
+          },
+          {
+            "year": 2022,
+            "works_count": 26,
+            "oa_works_count": 8,
+            "cited_by_count": 2180
+          },
+          {
+            "year": 2023,
+            "works_count": 20,
+            "oa_works_count": 7,
+            "cited_by_count": 2287
+          },
+          {
+            "year": 2024,
+            "works_count": 19,
+            "oa_works_count": 8,
+            "cited_by_count": 2684
+          },
+          {
+            "year": 2025,
+            "works_count": 22,
+            "oa_works_count": 12,
+            "cited_by_count": 3362
+          }
+        ]
+      }
+    },
+    {
+      "name": "K. F. Kelton",
+      "localPapers": 22,
+      "firstCount": 8,
+      "corrCount": 21,
+      "role": "both",
+      "degree": 61,
+      "primaryDomain": "热力学与玻璃形成能力（GFA）",
+      "domainCounts": {
+        "热力学与玻璃形成能力（GFA）": 17,
+        "大块金属玻璃成分与制备": 8,
+        "非晶物理与弛豫动力学": 9
+      },
+      "domainCount": 3,
+      "minYear": 1986,
+      "maxYear": 2021,
+      "institution": "Washington University in St. Louis",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5043654719",
+        "openalex_url": "https://openalex.org/A5043654719",
+        "display_name": "K. F. Kelton",
+        "orcid": "https://orcid.org/0000-0001-9857-9791",
+        "works_count": 348,
+        "cited_by_count": 12871,
+        "h_index": 58,
+        "i10_index": 206,
+        "mean_citedness_2yr": 5,
+        "institution": "Washington University in St. Louis",
+        "country_code": "US",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Quasicrystal Structures and Properties",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Thermodynamic and Structural Properties of Metals and Alloys"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 10,
+            "oa_works_count": 1,
+            "cited_by_count": 423
+          },
+          {
+            "year": 2013,
+            "works_count": 11,
+            "oa_works_count": 1,
+            "cited_by_count": 425
+          },
+          {
+            "year": 2014,
+            "works_count": 10,
+            "oa_works_count": 4,
+            "cited_by_count": 440
+          },
+          {
+            "year": 2015,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 557
+          },
+          {
+            "year": 2016,
+            "works_count": 10,
+            "oa_works_count": 7,
+            "cited_by_count": 490
+          },
+          {
+            "year": 2017,
+            "works_count": 8,
+            "oa_works_count": 3,
+            "cited_by_count": 555
+          },
+          {
+            "year": 2018,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 472
+          },
+          {
+            "year": 2019,
+            "works_count": 8,
+            "oa_works_count": 7,
+            "cited_by_count": 575
+          },
+          {
+            "year": 2020,
+            "works_count": 8,
+            "oa_works_count": 4,
+            "cited_by_count": 691
+          },
+          {
+            "year": 2021,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 539
+          },
+          {
+            "year": 2022,
+            "works_count": 6,
+            "oa_works_count": 3,
+            "cited_by_count": 596
+          },
+          {
+            "year": 2023,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 475
+          },
+          {
+            "year": 2024,
+            "works_count": 3,
+            "oa_works_count": 3,
+            "cited_by_count": 522
+          },
+          {
+            "year": 2025,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 523
+          }
+        ]
+      }
+    },
+    {
+      "name": "J. Schroers",
+      "localPapers": 23,
+      "firstCount": 15,
+      "corrCount": 18,
+      "role": "both",
+      "degree": 54,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 26,
+        "热力学与玻璃形成能力（GFA）": 8,
+        "非晶物理与弛豫动力学": 5,
+        "力学行为与剪切带机制": 3
+      },
+      "domainCount": 4,
+      "minYear": 1999,
+      "maxYear": 2019,
+      "institution": "Tohoku University",
+      "countryCode": "JP",
+      "openalex": {
+        "openalex_id": "A5030598389",
+        "openalex_url": "https://openalex.org/A5030598389",
+        "display_name": "Jan Schroers",
+        "orcid": "https://orcid.org/0000-0001-5877-6782",
+        "works_count": 313,
+        "cited_by_count": 18744,
+        "h_index": 75,
+        "i10_index": 207,
+        "mean_citedness_2yr": 6,
+        "institution": "Tohoku University",
+        "country_code": "JP",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Quasicrystal Structures and Properties",
+          "Microstructure and mechanical properties",
+          "Phase-change materials and chalcogenides"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 7,
+            "oa_works_count": 2,
+            "cited_by_count": 492
+          },
+          {
+            "year": 2013,
+            "works_count": 19,
+            "oa_works_count": 6,
+            "cited_by_count": 639
+          },
+          {
+            "year": 2014,
+            "works_count": 13,
+            "oa_works_count": 2,
+            "cited_by_count": 718
+          },
+          {
+            "year": 2015,
+            "works_count": 22,
+            "oa_works_count": 12,
+            "cited_by_count": 1012
+          },
+          {
+            "year": 2016,
+            "works_count": 16,
+            "oa_works_count": 12,
+            "cited_by_count": 880
+          },
+          {
+            "year": 2017,
+            "works_count": 17,
+            "oa_works_count": 9,
+            "cited_by_count": 1042
+          },
+          {
+            "year": 2018,
+            "works_count": 15,
+            "oa_works_count": 12,
+            "cited_by_count": 1008
+          },
+          {
+            "year": 2019,
+            "works_count": 19,
+            "oa_works_count": 11,
+            "cited_by_count": 1194
+          },
+          {
+            "year": 2020,
+            "works_count": 16,
+            "oa_works_count": 11,
+            "cited_by_count": 1218
+          },
+          {
+            "year": 2021,
+            "works_count": 18,
+            "oa_works_count": 13,
+            "cited_by_count": 1408
+          },
+          {
+            "year": 2022,
+            "works_count": 10,
+            "oa_works_count": 8,
+            "cited_by_count": 1472
+          },
+          {
+            "year": 2023,
+            "works_count": 14,
+            "oa_works_count": 13,
+            "cited_by_count": 1389
+          },
+          {
+            "year": 2024,
+            "works_count": 5,
+            "oa_works_count": 5,
+            "cited_by_count": 1374
+          },
+          {
+            "year": 2025,
+            "works_count": 5,
+            "oa_works_count": 4,
+            "cited_by_count": 1289
+          }
+        ]
+      }
+    },
+    {
+      "name": "E. Bouchbinder",
+      "localPapers": 22,
+      "firstCount": 11,
+      "corrCount": 11,
+      "role": "both",
+      "degree": 47,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "力学行为与剪切带机制": 7,
+        "非晶物理与弛豫动力学": 7,
+        "热力学与玻璃形成能力（GFA）": 3,
+        "大块金属玻璃成分与制备": 10
+      },
+      "domainCount": 4,
+      "minYear": 2003,
+      "maxYear": 2021,
+      "institution": "Weizmann Institute of Science",
+      "countryCode": "IL",
+      "openalex": {
+        "openalex_id": "A5057324414",
+        "openalex_url": "https://openalex.org/A5057324414",
+        "display_name": "Eran Bouchbinder",
+        "orcid": "https://orcid.org/0000-0001-8821-1635",
+        "works_count": 163,
+        "cited_by_count": 6470,
+        "h_index": 47,
+        "i10_index": 105,
+        "mean_citedness_2yr": 3.19,
+        "institution": "Weizmann Institute of Science",
+        "country_code": "IL",
+        "top_topics": [
+          "Material Dynamics and Properties",
+          "Theoretical and Computational Physics",
+          "Fatigue and fracture mechanics",
+          "Glass properties and applications",
+          "Elasticity and Wave Propagation"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 5,
+            "oa_works_count": 5,
+            "cited_by_count": 132
+          },
+          {
+            "year": 2013,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 129
+          },
+          {
+            "year": 2014,
+            "works_count": 6,
+            "oa_works_count": 6,
+            "cited_by_count": 208
+          },
+          {
+            "year": 2015,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 230
+          },
+          {
+            "year": 2016,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 243
+          },
+          {
+            "year": 2017,
+            "works_count": 8,
+            "oa_works_count": 7,
+            "cited_by_count": 275
+          },
+          {
+            "year": 2018,
+            "works_count": 10,
+            "oa_works_count": 8,
+            "cited_by_count": 283
+          },
+          {
+            "year": 2019,
+            "works_count": 9,
+            "oa_works_count": 7,
+            "cited_by_count": 364
+          },
+          {
+            "year": 2020,
+            "works_count": 7,
+            "oa_works_count": 6,
+            "cited_by_count": 552
+          },
+          {
+            "year": 2021,
+            "works_count": 11,
+            "oa_works_count": 11,
+            "cited_by_count": 589
+          },
+          {
+            "year": 2022,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 557
+          },
+          {
+            "year": 2023,
+            "works_count": 8,
+            "oa_works_count": 8,
+            "cited_by_count": 544
+          },
+          {
+            "year": 2024,
+            "works_count": 13,
+            "oa_works_count": 13,
+            "cited_by_count": 602
+          },
+          {
+            "year": 2025,
+            "works_count": 6,
+            "oa_works_count": 6,
+            "cited_by_count": 591
+          }
+        ]
+      }
+    },
+    {
+      "name": "Xiongjun Liu",
+      "localPapers": 13,
+      "firstCount": 1,
+      "corrCount": 12,
+      "role": "both",
+      "degree": 57,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 3,
+        "大块金属玻璃成分与制备": 10,
+        "热力学与玻璃形成能力（GFA）": 4,
+        "AI4Science": 1
+      },
+      "domainCount": 4,
+      "minYear": 2010,
+      "maxYear": 2024,
+      "institution": "State Key Laboratory for Advanced Metals and Materials",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5101937067",
+        "openalex_url": "https://openalex.org/A5101937067",
+        "display_name": "Xiongjun Liu",
+        "orcid": "https://orcid.org/0000-0002-1663-4636",
+        "works_count": 218,
+        "cited_by_count": 17958,
+        "h_index": 54,
+        "i10_index": 156,
+        "mean_citedness_2yr": 11.02,
+        "institution": "State Key Laboratory for Advanced Metals and Materials",
+        "country_code": "CN",
+        "top_topics": [
+          "High Entropy Alloys Studies",
+          "Metallic Glasses and Amorphous Alloys",
+          "Microstructure and mechanical properties",
+          "Intermetallics and Advanced Alloy Properties",
+          "Quasicrystal Structures and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 31
+          },
+          {
+            "year": 2013,
+            "works_count": 8,
+            "oa_works_count": 1,
+            "cited_by_count": 25
+          },
+          {
+            "year": 2014,
+            "works_count": 6,
+            "oa_works_count": 0,
+            "cited_by_count": 56
+          },
+          {
+            "year": 2015,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 102
+          },
+          {
+            "year": 2016,
+            "works_count": 13,
+            "oa_works_count": 6,
+            "cited_by_count": 174
+          },
+          {
+            "year": 2017,
+            "works_count": 9,
+            "oa_works_count": 3,
+            "cited_by_count": 328
+          },
+          {
+            "year": 2018,
+            "works_count": 21,
+            "oa_works_count": 7,
+            "cited_by_count": 663
+          },
+          {
+            "year": 2019,
+            "works_count": 12,
+            "oa_works_count": 5,
+            "cited_by_count": 883
+          },
+          {
+            "year": 2020,
+            "works_count": 9,
+            "oa_works_count": 3,
+            "cited_by_count": 1224
+          },
+          {
+            "year": 2021,
+            "works_count": 15,
+            "oa_works_count": 5,
+            "cited_by_count": 1488
+          },
+          {
+            "year": 2022,
+            "works_count": 20,
+            "oa_works_count": 6,
+            "cited_by_count": 2008
+          },
+          {
+            "year": 2023,
+            "works_count": 21,
+            "oa_works_count": 7,
+            "cited_by_count": 2054
+          },
+          {
+            "year": 2024,
+            "works_count": 27,
+            "oa_works_count": 8,
+            "cited_by_count": 2563
+          },
+          {
+            "year": 2025,
+            "works_count": 19,
+            "oa_works_count": 6,
+            "cited_by_count": 3185
+          }
+        ]
+      }
+    },
+    {
+      "name": "Logan Ward",
+      "localPapers": 9,
+      "firstCount": 8,
+      "corrCount": 5,
+      "role": "both",
+      "degree": 60,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "AI4Science": 3,
+        "大块金属玻璃成分与制备": 9,
+        "非晶物理与弛豫动力学": 1,
+        "热力学与玻璃形成能力（GFA）": 3
+      },
+      "domainCount": 4,
+      "minYear": 1992,
+      "maxYear": 2018,
+      "institution": "Argonne National Laboratory",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5021403239",
+        "openalex_url": "https://openalex.org/A5021403239",
+        "display_name": "Logan T. Ward",
+        "orcid": "https://orcid.org/0000-0002-1323-5939",
+        "works_count": 658,
+        "cited_by_count": 10520,
+        "h_index": 38,
+        "i10_index": 79,
+        "mean_citedness_2yr": 8.66,
+        "institution": "Argonne National Laboratory",
+        "country_code": "US",
+        "top_topics": [
+          "Crystal structures of chemical compounds",
+          "X-ray Diffraction in Crystallography",
+          "Crystal Structures and Properties",
+          "Machine Learning in Materials Science",
+          "Advanced Chemical Physics Studies"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 3
+          },
+          {
+            "year": 2013,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 4
+          },
+          {
+            "year": 2014,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 11
+          },
+          {
+            "year": 2015,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 26
+          },
+          {
+            "year": 2016,
+            "works_count": 5,
+            "oa_works_count": 4,
+            "cited_by_count": 26
+          },
+          {
+            "year": 2017,
+            "works_count": 5,
+            "oa_works_count": 0,
+            "cited_by_count": 60
+          },
+          {
+            "year": 2018,
+            "works_count": 13,
+            "oa_works_count": 7,
+            "cited_by_count": 188
+          },
+          {
+            "year": 2019,
+            "works_count": 15,
+            "oa_works_count": 8,
+            "cited_by_count": 419
+          },
+          {
+            "year": 2020,
+            "works_count": 10,
+            "oa_works_count": 8,
+            "cited_by_count": 718
+          },
+          {
+            "year": 2021,
+            "works_count": 526,
+            "oa_works_count": 522,
+            "cited_by_count": 772
+          },
+          {
+            "year": 2022,
+            "works_count": 11,
+            "oa_works_count": 10,
+            "cited_by_count": 953
+          },
+          {
+            "year": 2023,
+            "works_count": 23,
+            "oa_works_count": 20,
+            "cited_by_count": 1135
+          },
+          {
+            "year": 2024,
+            "works_count": 15,
+            "oa_works_count": 13,
+            "cited_by_count": 1502
+          },
+          {
+            "year": 2025,
+            "works_count": 12,
+            "oa_works_count": 7,
+            "cited_by_count": 1820
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tsuyoshi Masumoto",
+      "localPapers": 27,
+      "firstCount": 1,
+      "corrCount": 26,
+      "role": "both",
+      "degree": 13,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 11,
+        "大块金属玻璃成分与制备": 25,
+        "力学行为与剪切带机制": 12,
+        "热力学与玻璃形成能力（GFA）": 2
+      },
+      "domainCount": 4,
+      "minYear": 1981,
+      "maxYear": 1997,
+      "institution": "Research Institute for Electromagnetic Materials",
+      "countryCode": "JP",
+      "openalex": {
+        "openalex_id": "A5110128442",
+        "openalex_url": "https://openalex.org/A5110128442",
+        "display_name": "Tsuyoshi Masumoto",
+        "orcid": null,
+        "works_count": 563,
+        "cited_by_count": 21919,
+        "h_index": 66,
+        "i10_index": 274,
+        "mean_citedness_2yr": 0,
+        "institution": "Research Institute for Electromagnetic Materials",
+        "country_code": "JP",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Quasicrystal Structures and Properties",
+          "Magnetic Properties and Applications",
+          "Metallurgical and Alloy Processes",
+          "Material Dynamics and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 492
+          },
+          {
+            "year": 2013,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 553
+          },
+          {
+            "year": 2014,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 500
+          },
+          {
+            "year": 2015,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 455
+          },
+          {
+            "year": 2016,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 428
+          },
+          {
+            "year": 2017,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 478
+          },
+          {
+            "year": 2018,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 427
+          },
+          {
+            "year": 2019,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 463
+          },
+          {
+            "year": 2020,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 442
+          },
+          {
+            "year": 2021,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 416
+          },
+          {
+            "year": 2022,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 398
+          },
+          {
+            "year": 2023,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 420
+          },
+          {
+            "year": 2024,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 314
+          },
+          {
+            "year": 2025,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 331
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wei Zhang",
+      "localPapers": 12,
+      "firstCount": 7,
+      "corrCount": 7,
+      "role": "both",
+      "degree": 36,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 12,
+        "热力学与玻璃形成能力（GFA）": 4,
+        "力学行为与剪切带机制": 2
+      },
+      "domainCount": 3,
+      "minYear": 2004,
+      "maxYear": 2026,
+      "institution": "Harbin University of Science and Technology",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5100441502",
+        "openalex_url": "https://openalex.org/A5100441502",
+        "display_name": "Wei Zhang",
+        "orcid": "https://orcid.org/0009-0001-8040-9708",
+        "works_count": 1828,
+        "cited_by_count": 23546,
+        "h_index": 46,
+        "i10_index": 161,
+        "mean_citedness_2yr": 5.43,
+        "institution": "Harbin University of Science and Technology",
+        "country_code": "CN",
+        "top_topics": [
+          "Glioma Diagnosis and Treatment",
+          "Cancer Immunotherapy and Biomarkers",
+          "Gut microbiota and health",
+          "Advanced Neural Network Applications",
+          "Radiomics and Machine Learning in Medical Imaging"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 3,
+            "oa_works_count": 2,
+            "cited_by_count": 113
+          },
+          {
+            "year": 2013,
+            "works_count": 13,
+            "oa_works_count": 10,
+            "cited_by_count": 174
+          },
+          {
+            "year": 2014,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 604
+          },
+          {
+            "year": 2015,
+            "works_count": 13,
+            "oa_works_count": 9,
+            "cited_by_count": 908
+          },
+          {
+            "year": 2016,
+            "works_count": 7,
+            "oa_works_count": 6,
+            "cited_by_count": 1199
+          },
+          {
+            "year": 2017,
+            "works_count": 13,
+            "oa_works_count": 12,
+            "cited_by_count": 1419
+          },
+          {
+            "year": 2018,
+            "works_count": 12,
+            "oa_works_count": 10,
+            "cited_by_count": 1503
+          },
+          {
+            "year": 2019,
+            "works_count": 11,
+            "oa_works_count": 10,
+            "cited_by_count": 1713
+          },
+          {
+            "year": 2020,
+            "works_count": 14,
+            "oa_works_count": 11,
+            "cited_by_count": 1835
+          },
+          {
+            "year": 2021,
+            "works_count": 17,
+            "oa_works_count": 15,
+            "cited_by_count": 2017
+          },
+          {
+            "year": 2022,
+            "works_count": 33,
+            "oa_works_count": 22,
+            "cited_by_count": 1910
+          },
+          {
+            "year": 2023,
+            "works_count": 25,
+            "oa_works_count": 19,
+            "cited_by_count": 1776
+          },
+          {
+            "year": 2024,
+            "works_count": 19,
+            "oa_works_count": 15,
+            "cited_by_count": 1815
+          },
+          {
+            "year": 2025,
+            "works_count": 49,
+            "oa_works_count": 39,
+            "cited_by_count": 2027
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lihua Chen",
+      "localPapers": 6,
+      "firstCount": 5,
+      "corrCount": 1,
+      "role": "both",
+      "degree": 36,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 1,
+        "AI4Science（机器学习/高通量）": 1,
+        "非晶物理与弛豫动力学": 2,
+        "AI4Science": 2
+      },
+      "domainCount": 4,
+      "minYear": 2017,
+      "maxYear": 2020,
+      "institution": "Jiangnan University",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5100620552",
+        "openalex_url": "https://openalex.org/A5100620552",
+        "display_name": "Lixin Chen",
+        "orcid": "https://orcid.org/0000-0002-9624-918X",
+        "works_count": 425,
+        "cited_by_count": 17293,
+        "h_index": 63,
+        "i10_index": 280,
+        "mean_citedness_2yr": 19.59,
+        "institution": "Jiangnan University",
+        "country_code": "CN",
+        "top_topics": [
+          "Hydrogen Storage and Materials",
+          "Hydrogen embrittlement and corrosion behaviors in metals",
+          "Lithium- and Sodium-Ion Battery Electrodes",
+          "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+          "Energetic Materials and Combustion"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 11,
+            "oa_works_count": 1,
+            "cited_by_count": 126
+          },
+          {
+            "year": 2013,
+            "works_count": 14,
+            "oa_works_count": 0,
+            "cited_by_count": 171
+          },
+          {
+            "year": 2014,
+            "works_count": 10,
+            "oa_works_count": 1,
+            "cited_by_count": 189
+          },
+          {
+            "year": 2015,
+            "works_count": 11,
+            "oa_works_count": 1,
+            "cited_by_count": 194
+          },
+          {
+            "year": 2016,
+            "works_count": 12,
+            "oa_works_count": 2,
+            "cited_by_count": 213
+          },
+          {
+            "year": 2017,
+            "works_count": 11,
+            "oa_works_count": 3,
+            "cited_by_count": 279
+          },
+          {
+            "year": 2018,
+            "works_count": 10,
+            "oa_works_count": 1,
+            "cited_by_count": 336
+          },
+          {
+            "year": 2019,
+            "works_count": 17,
+            "oa_works_count": 4,
+            "cited_by_count": 455
+          },
+          {
+            "year": 2020,
+            "works_count": 17,
+            "oa_works_count": 2,
+            "cited_by_count": 560
+          },
+          {
+            "year": 2021,
+            "works_count": 26,
+            "oa_works_count": 4,
+            "cited_by_count": 774
+          },
+          {
+            "year": 2022,
+            "works_count": 39,
+            "oa_works_count": 9,
+            "cited_by_count": 1021
+          },
+          {
+            "year": 2023,
+            "works_count": 40,
+            "oa_works_count": 7,
+            "cited_by_count": 1759
+          },
+          {
+            "year": 2024,
+            "works_count": 50,
+            "oa_works_count": 16,
+            "cited_by_count": 2728
+          },
+          {
+            "year": 2025,
+            "works_count": 47,
+            "oa_works_count": 14,
+            "cited_by_count": 3860
+          }
+        ]
+      }
+    },
+    {
+      "name": "Yuanchao Hu",
+      "localPapers": 7,
+      "firstCount": 7,
+      "corrCount": 0,
+      "role": "first",
+      "degree": 28,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 2,
+        "非晶物理与弛豫动力学": 5
+      },
+      "domainCount": 2,
+      "minYear": 2015,
+      "maxYear": 2018,
+      "institution": "Songshan Lake Materials Laboratory",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5041382481",
+        "openalex_url": "https://openalex.org/A5041382481",
+        "display_name": "Yuan‐Chao Hu",
+        "orcid": "https://orcid.org/0000-0001-9872-7854",
+        "works_count": 76,
+        "cited_by_count": 2733,
+        "h_index": 25,
+        "i10_index": 44,
+        "mean_citedness_2yr": 7.78,
+        "institution": "Songshan Lake Materials Laboratory",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Phase-change materials and chalcogenides",
+          "Electrocatalysts for Energy Conversion"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2013,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 1
+          },
+          {
+            "year": 2015,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 3
+          },
+          {
+            "year": 2016,
+            "works_count": 5,
+            "oa_works_count": 3,
+            "cited_by_count": 26
+          },
+          {
+            "year": 2017,
+            "works_count": 8,
+            "oa_works_count": 4,
+            "cited_by_count": 91
+          },
+          {
+            "year": 2018,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 104
+          },
+          {
+            "year": 2019,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 117
+          },
+          {
+            "year": 2020,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 158
+          },
+          {
+            "year": 2021,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 207
+          },
+          {
+            "year": 2022,
+            "works_count": 6,
+            "oa_works_count": 2,
+            "cited_by_count": 240
+          },
+          {
+            "year": 2023,
+            "works_count": 8,
+            "oa_works_count": 3,
+            "cited_by_count": 314
+          },
+          {
+            "year": 2024,
+            "works_count": 10,
+            "oa_works_count": 4,
+            "cited_by_count": 401
+          },
+          {
+            "year": 2025,
+            "works_count": 18,
+            "oa_works_count": 7,
+            "cited_by_count": 462
+          }
+        ]
+      }
+    },
+    {
+      "name": "Hui Wang",
+      "localPapers": 2,
+      "firstCount": 0,
+      "corrCount": 2,
+      "role": "corr",
+      "degree": 37,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 2,
+        "热力学与玻璃形成能力（GFA）": 1,
+        "力学行为与剪切带机制": 1
+      },
+      "domainCount": 3,
+      "minYear": 2018,
+      "maxYear": 2020,
+      "institution": "University of Science and Technology of China",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5100628512",
+        "openalex_url": "https://openalex.org/A5100628512",
+        "display_name": "Haihui Wang",
+        "orcid": "https://orcid.org/0000-0002-2917-4739",
+        "works_count": 550,
+        "cited_by_count": 47520,
+        "h_index": 112,
+        "i10_index": 433,
+        "mean_citedness_2yr": 12.66,
+        "institution": "University of Science and Technology of China",
+        "country_code": "CN",
+        "top_topics": [
+          "Membrane Separation and Gas Transport",
+          "Advancements in Solid Oxide Fuel Cells",
+          "Lithium- and Sodium-Ion Battery Electrodes",
+          "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+          "Membrane Separation Technologies"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 16,
+            "oa_works_count": 1,
+            "cited_by_count": 675
+          },
+          {
+            "year": 2013,
+            "works_count": 20,
+            "oa_works_count": 2,
+            "cited_by_count": 973
+          },
+          {
+            "year": 2014,
+            "works_count": 21,
+            "oa_works_count": 3,
+            "cited_by_count": 1046
+          },
+          {
+            "year": 2015,
+            "works_count": 30,
+            "oa_works_count": 6,
+            "cited_by_count": 1263
+          },
+          {
+            "year": 2016,
+            "works_count": 28,
+            "oa_works_count": 4,
+            "cited_by_count": 1552
+          },
+          {
+            "year": 2017,
+            "works_count": 36,
+            "oa_works_count": 5,
+            "cited_by_count": 1776
+          },
+          {
+            "year": 2018,
+            "works_count": 43,
+            "oa_works_count": 10,
+            "cited_by_count": 2431
+          },
+          {
+            "year": 2019,
+            "works_count": 22,
+            "oa_works_count": 3,
+            "cited_by_count": 3412
+          },
+          {
+            "year": 2020,
+            "works_count": 19,
+            "oa_works_count": 1,
+            "cited_by_count": 4202
+          },
+          {
+            "year": 2021,
+            "works_count": 30,
+            "oa_works_count": 4,
+            "cited_by_count": 4321
+          },
+          {
+            "year": 2022,
+            "works_count": 47,
+            "oa_works_count": 15,
+            "cited_by_count": 4427
+          },
+          {
+            "year": 2023,
+            "works_count": 44,
+            "oa_works_count": 18,
+            "cited_by_count": 4698
+          },
+          {
+            "year": 2024,
+            "works_count": 41,
+            "oa_works_count": 15,
+            "cited_by_count": 5022
+          },
+          {
+            "year": 2025,
+            "works_count": 25,
+            "oa_works_count": 10,
+            "cited_by_count": 5224
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tran Doan Huan",
+      "localPapers": 4,
+      "firstCount": 4,
+      "corrCount": 1,
+      "role": "both",
+      "degree": 32,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 2,
+        "力学行为与剪切带机制": 2,
+        "AI4Science（机器学习/高通量）": 1
+      },
+      "domainCount": 3,
+      "minYear": 2015,
+      "maxYear": 2025,
+      "institution": "Georgia Institute of Technology",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5017719372",
+        "openalex_url": "https://openalex.org/A5017719372",
+        "display_name": "Tran Doan Huan",
+        "orcid": "https://orcid.org/0000-0002-8093-9426",
+        "works_count": 123,
+        "cited_by_count": 9014,
+        "h_index": 42,
+        "i10_index": 82,
+        "mean_citedness_2yr": 21.36,
+        "institution": "Georgia Institute of Technology",
+        "country_code": "US",
+        "top_topics": [
+          "Machine Learning in Materials Science",
+          "Advanced Chemical Physics Studies",
+          "Dielectric materials and actuators",
+          "Computational Drug Discovery Methods",
+          "High voltage insulation and dielectric phenomena"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 7
+          },
+          {
+            "year": 2013,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 12
+          },
+          {
+            "year": 2014,
+            "works_count": 14,
+            "oa_works_count": 4,
+            "cited_by_count": 34
+          },
+          {
+            "year": 2015,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 45
+          },
+          {
+            "year": 2016,
+            "works_count": 16,
+            "oa_works_count": 5,
+            "cited_by_count": 155
+          },
+          {
+            "year": 2017,
+            "works_count": 10,
+            "oa_works_count": 7,
+            "cited_by_count": 276
+          },
+          {
+            "year": 2018,
+            "works_count": 8,
+            "oa_works_count": 3,
+            "cited_by_count": 441
+          },
+          {
+            "year": 2019,
+            "works_count": 7,
+            "oa_works_count": 3,
+            "cited_by_count": 565
+          },
+          {
+            "year": 2020,
+            "works_count": 15,
+            "oa_works_count": 9,
+            "cited_by_count": 767
+          },
+          {
+            "year": 2021,
+            "works_count": 6,
+            "oa_works_count": 3,
+            "cited_by_count": 851
+          },
+          {
+            "year": 2022,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 811
+          },
+          {
+            "year": 2023,
+            "works_count": 8,
+            "oa_works_count": 7,
+            "cited_by_count": 1006
+          },
+          {
+            "year": 2024,
+            "works_count": 3,
+            "oa_works_count": 2,
+            "cited_by_count": 1015
+          },
+          {
+            "year": 2025,
+            "works_count": 3,
+            "oa_works_count": 3,
+            "cited_by_count": 1329
+          }
+        ]
+      }
+    },
+    {
+      "name": "H. B. Yu",
+      "localPapers": 9,
+      "firstCount": 8,
+      "corrCount": 3,
+      "role": "both",
+      "degree": 21,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 10,
+        "力学行为与剪切带机制": 2,
+        "大块金属玻璃成分与制备": 1,
+        "热力学与玻璃形成能力（GFA）": 1
+      },
+      "domainCount": 4,
+      "minYear": 2010,
+      "maxYear": 2015,
+      "institution": "Huazhong University of Science and Technology",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5088579113",
+        "openalex_url": "https://openalex.org/A5088579113",
+        "display_name": "Hai‐Bin Yu",
+        "orcid": "https://orcid.org/0000-0003-0645-0187",
+        "works_count": 133,
+        "cited_by_count": 6165,
+        "h_index": 40,
+        "i10_index": 75,
+        "mean_citedness_2yr": 8.28,
+        "institution": "Huazhong University of Science and Technology",
+        "country_code": "CN",
+        "top_topics": [
+          "Material Dynamics and Properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "Glass properties and applications",
+          "High Entropy Alloys Studies",
+          "Phase-change materials and chalcogenides"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 61
+          },
+          {
+            "year": 2013,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 133
+          },
+          {
+            "year": 2014,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 190
+          },
+          {
+            "year": 2015,
+            "works_count": 14,
+            "oa_works_count": 11,
+            "cited_by_count": 221
+          },
+          {
+            "year": 2016,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 279
+          },
+          {
+            "year": 2017,
+            "works_count": 5,
+            "oa_works_count": 4,
+            "cited_by_count": 327
+          },
+          {
+            "year": 2018,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 255
+          },
+          {
+            "year": 2019,
+            "works_count": 5,
+            "oa_works_count": 3,
+            "cited_by_count": 289
+          },
+          {
+            "year": 2020,
+            "works_count": 8,
+            "oa_works_count": 3,
+            "cited_by_count": 333
+          },
+          {
+            "year": 2021,
+            "works_count": 6,
+            "oa_works_count": 2,
+            "cited_by_count": 427
+          },
+          {
+            "year": 2022,
+            "works_count": 8,
+            "oa_works_count": 5,
+            "cited_by_count": 435
+          },
+          {
+            "year": 2023,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 501
+          },
+          {
+            "year": 2024,
+            "works_count": 19,
+            "oa_works_count": 13,
+            "cited_by_count": 637
+          },
+          {
+            "year": 2025,
+            "works_count": 19,
+            "oa_works_count": 15,
+            "cited_by_count": 899
+          }
+        ]
+      }
+    },
+    {
+      "name": "Chiho Kim",
+      "localPapers": 3,
+      "firstCount": 3,
+      "corrCount": 0,
+      "role": "first",
+      "degree": 26,
+      "primaryDomain": "AI4Science（机器学习/高通量）",
+      "domainCounts": {
+        "AI4Science（机器学习/高通量）": 1,
+        "AI4Science": 1,
+        "非晶物理与弛豫动力学": 1
+      },
+      "domainCount": 3,
+      "minYear": 2018,
+      "maxYear": 2020,
+      "institution": "Georgia Institute of Technology",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5018939520",
+        "openalex_url": "https://openalex.org/A5018939520",
+        "display_name": "Chiho Kim",
+        "orcid": "https://orcid.org/0000-0002-1814-4980",
+        "works_count": 111,
+        "cited_by_count": 8356,
+        "h_index": 32,
+        "i10_index": 45,
+        "mean_citedness_2yr": 14.8,
+        "institution": "Georgia Institute of Technology",
+        "country_code": "US",
+        "top_topics": [
+          "Machine Learning in Materials Science",
+          "Computational Drug Discovery Methods",
+          "Advanced Chemical Physics Studies",
+          "Surface and Thin Film Phenomena",
+          "Semiconductor materials and interfaces"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 12
+          },
+          {
+            "year": 2013,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 20
+          },
+          {
+            "year": 2014,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 23
+          },
+          {
+            "year": 2015,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 21
+          },
+          {
+            "year": 2016,
+            "works_count": 7,
+            "oa_works_count": 3,
+            "cited_by_count": 30
+          },
+          {
+            "year": 2017,
+            "works_count": 5,
+            "oa_works_count": 4,
+            "cited_by_count": 74
+          },
+          {
+            "year": 2018,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 168
+          },
+          {
+            "year": 2019,
+            "works_count": 17,
+            "oa_works_count": 3,
+            "cited_by_count": 387
+          },
+          {
+            "year": 2020,
+            "works_count": 10,
+            "oa_works_count": 5,
+            "cited_by_count": 713
+          },
+          {
+            "year": 2021,
+            "works_count": 6,
+            "oa_works_count": 0,
+            "cited_by_count": 798
+          },
+          {
+            "year": 2022,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 811
+          },
+          {
+            "year": 2023,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 971
+          },
+          {
+            "year": 2024,
+            "works_count": 7,
+            "oa_works_count": 4,
+            "cited_by_count": 994
+          },
+          {
+            "year": 2025,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 1415
+          }
+        ]
+      }
+    },
+    {
+      "name": "C. T. Liu",
+      "localPapers": 6,
+      "firstCount": 1,
+      "corrCount": 5,
+      "role": "both",
+      "degree": 17,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 5,
+        "热力学与玻璃形成能力（GFA）": 3,
+        "力学行为与剪切带机制": 2
+      },
+      "domainCount": 3,
+      "minYear": 1998,
+      "maxYear": 2011,
+      "institution": "City University of Hong Kong",
+      "countryCode": "HK",
+      "openalex": {
+        "openalex_id": "A5100353168",
+        "openalex_url": "https://openalex.org/A5100353168",
+        "display_name": "C.T. Liu",
+        "orcid": "https://orcid.org/0000-0001-7888-9725",
+        "works_count": 783,
+        "cited_by_count": 75413,
+        "h_index": 133,
+        "i10_index": 602,
+        "mean_citedness_2yr": 22.57,
+        "institution": "City University of Hong Kong",
+        "country_code": "HK",
+        "top_topics": [
+          "Intermetallics and Advanced Alloy Properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "High Entropy Alloys Studies",
+          "High Temperature Alloys and Creep",
+          "Microstructure and mechanical properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 18,
+            "oa_works_count": 2,
+            "cited_by_count": 1223
+          },
+          {
+            "year": 2013,
+            "works_count": 18,
+            "oa_works_count": 4,
+            "cited_by_count": 1307
+          },
+          {
+            "year": 2014,
+            "works_count": 22,
+            "oa_works_count": 7,
+            "cited_by_count": 1356
+          },
+          {
+            "year": 2015,
+            "works_count": 24,
+            "oa_works_count": 8,
+            "cited_by_count": 1696
+          },
+          {
+            "year": 2016,
+            "works_count": 33,
+            "oa_works_count": 16,
+            "cited_by_count": 2141
+          },
+          {
+            "year": 2017,
+            "works_count": 28,
+            "oa_works_count": 9,
+            "cited_by_count": 2224
+          },
+          {
+            "year": 2018,
+            "works_count": 29,
+            "oa_works_count": 10,
+            "cited_by_count": 2831
+          },
+          {
+            "year": 2019,
+            "works_count": 20,
+            "oa_works_count": 9,
+            "cited_by_count": 3249
+          },
+          {
+            "year": 2020,
+            "works_count": 34,
+            "oa_works_count": 13,
+            "cited_by_count": 4073
+          },
+          {
+            "year": 2021,
+            "works_count": 33,
+            "oa_works_count": 17,
+            "cited_by_count": 4794
+          },
+          {
+            "year": 2022,
+            "works_count": 23,
+            "oa_works_count": 16,
+            "cited_by_count": 6216
+          },
+          {
+            "year": 2023,
+            "works_count": 10,
+            "oa_works_count": 5,
+            "cited_by_count": 6523
+          },
+          {
+            "year": 2024,
+            "works_count": 11,
+            "oa_works_count": 6,
+            "cited_by_count": 7621
+          },
+          {
+            "year": 2025,
+            "works_count": 10,
+            "oa_works_count": 4,
+            "cited_by_count": 8408
+          }
+        ]
+      }
+    },
+    {
+      "name": "B. A. Sun",
+      "localPapers": 3,
+      "firstCount": 1,
+      "corrCount": 2,
+      "role": "both",
+      "degree": 23,
+      "primaryDomain": "力学行为与剪切带机制",
+      "domainCounts": {
+        "力学行为与剪切带机制": 2,
+        "大块金属玻璃成分与制备": 1
+      },
+      "domainCount": 2,
+      "minYear": 2010,
+      "maxYear": 2023,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5048410691",
+        "openalex_url": "https://openalex.org/A5048410691",
+        "display_name": "Baoan Sun",
+        "orcid": "https://orcid.org/0000-0001-5306-1817",
+        "works_count": 181,
+        "cited_by_count": 6459,
+        "h_index": 41,
+        "i10_index": 131,
+        "mean_citedness_2yr": 9.04,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Microstructure and mechanical properties",
+          "Material Dynamics and Properties",
+          "High Entropy Alloys Studies",
+          "Phase-change materials and chalcogenides"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 10,
+            "oa_works_count": 1,
+            "cited_by_count": 57
+          },
+          {
+            "year": 2013,
+            "works_count": 9,
+            "oa_works_count": 1,
+            "cited_by_count": 110
+          },
+          {
+            "year": 2014,
+            "works_count": 6,
+            "oa_works_count": 4,
+            "cited_by_count": 114
+          },
+          {
+            "year": 2015,
+            "works_count": 7,
+            "oa_works_count": 2,
+            "cited_by_count": 205
+          },
+          {
+            "year": 2016,
+            "works_count": 15,
+            "oa_works_count": 10,
+            "cited_by_count": 343
+          },
+          {
+            "year": 2017,
+            "works_count": 11,
+            "oa_works_count": 3,
+            "cited_by_count": 362
+          },
+          {
+            "year": 2018,
+            "works_count": 11,
+            "oa_works_count": 3,
+            "cited_by_count": 364
+          },
+          {
+            "year": 2019,
+            "works_count": 5,
+            "oa_works_count": 3,
+            "cited_by_count": 352
+          },
+          {
+            "year": 2020,
+            "works_count": 13,
+            "oa_works_count": 8,
+            "cited_by_count": 437
+          },
+          {
+            "year": 2021,
+            "works_count": 19,
+            "oa_works_count": 8,
+            "cited_by_count": 458
+          },
+          {
+            "year": 2022,
+            "works_count": 14,
+            "oa_works_count": 6,
+            "cited_by_count": 540
+          },
+          {
+            "year": 2023,
+            "works_count": 13,
+            "oa_works_count": 3,
+            "cited_by_count": 562
+          },
+          {
+            "year": 2024,
+            "works_count": 13,
+            "oa_works_count": 7,
+            "cited_by_count": 615
+          },
+          {
+            "year": 2025,
+            "works_count": 20,
+            "oa_works_count": 10,
+            "cited_by_count": 909
+          }
+        ]
+      }
+    },
+    {
+      "name": "Jian Zhi Xu",
+      "localPapers": 14,
+      "firstCount": 2,
+      "corrCount": 13,
+      "role": "both",
+      "degree": 11,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 15,
+        "力学行为与剪切带机制": 13,
+        "热力学与玻璃形成能力（GFA）": 2
+      },
+      "domainCount": 3,
+      "minYear": 2003,
+      "maxYear": 2015,
+      "institution": "Shenzhen University",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5100335022",
+        "openalex_url": "https://openalex.org/A5100335022",
+        "display_name": "Jian Zhi Xu",
+        "orcid": "https://orcid.org/0000-0002-9370-4829",
+        "works_count": 426,
+        "cited_by_count": 19757,
+        "h_index": 74,
+        "i10_index": 296,
+        "mean_citedness_2yr": 10.19,
+        "institution": "Shenzhen University",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Surface Modification and Superhydrophobicity",
+          "Polymer Surface Interaction Studies",
+          "Crystallography and molecular interactions",
+          "Quasicrystal Structures and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 13,
+            "oa_works_count": 0,
+            "cited_by_count": 464
+          },
+          {
+            "year": 2013,
+            "works_count": 10,
+            "oa_works_count": 1,
+            "cited_by_count": 518
+          },
+          {
+            "year": 2014,
+            "works_count": 22,
+            "oa_works_count": 3,
+            "cited_by_count": 562
+          },
+          {
+            "year": 2015,
+            "works_count": 27,
+            "oa_works_count": 9,
+            "cited_by_count": 697
+          },
+          {
+            "year": 2016,
+            "works_count": 17,
+            "oa_works_count": 1,
+            "cited_by_count": 803
+          },
+          {
+            "year": 2017,
+            "works_count": 26,
+            "oa_works_count": 7,
+            "cited_by_count": 899
+          },
+          {
+            "year": 2018,
+            "works_count": 23,
+            "oa_works_count": 3,
+            "cited_by_count": 933
+          },
+          {
+            "year": 2019,
+            "works_count": 23,
+            "oa_works_count": 8,
+            "cited_by_count": 1091
+          },
+          {
+            "year": 2020,
+            "works_count": 19,
+            "oa_works_count": 5,
+            "cited_by_count": 1320
+          },
+          {
+            "year": 2021,
+            "works_count": 26,
+            "oa_works_count": 7,
+            "cited_by_count": 1481
+          },
+          {
+            "year": 2022,
+            "works_count": 16,
+            "oa_works_count": 8,
+            "cited_by_count": 1623
+          },
+          {
+            "year": 2023,
+            "works_count": 29,
+            "oa_works_count": 10,
+            "cited_by_count": 1538
+          },
+          {
+            "year": 2024,
+            "works_count": 24,
+            "oa_works_count": 6,
+            "cited_by_count": 1921
+          },
+          {
+            "year": 2025,
+            "works_count": 16,
+            "oa_works_count": 8,
+            "cited_by_count": 2116
+          }
+        ]
+      }
+    },
+    {
+      "name": "P. Wen",
+      "localPapers": 1,
+      "firstCount": 0,
+      "corrCount": 1,
+      "role": "corr",
+      "degree": 23,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 1
+      },
+      "domainCount": 1,
+      "minYear": 2016,
+      "maxYear": 2016,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5074256187",
+        "openalex_url": "https://openalex.org/A5074256187",
+        "display_name": "Ping Wen",
+        "orcid": "https://orcid.org/0000-0002-2376-9723",
+        "works_count": 108,
+        "cited_by_count": 3903,
+        "h_index": 36,
+        "i10_index": 74,
+        "mean_citedness_2yr": 7.17,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Tribology and Lubrication Engineering",
+          "Lubricants and Their Additives"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 64
+          },
+          {
+            "year": 2013,
+            "works_count": 8,
+            "oa_works_count": 2,
+            "cited_by_count": 109
+          },
+          {
+            "year": 2014,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 123
+          },
+          {
+            "year": 2015,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 111
+          },
+          {
+            "year": 2016,
+            "works_count": 9,
+            "oa_works_count": 1,
+            "cited_by_count": 129
+          },
+          {
+            "year": 2017,
+            "works_count": 7,
+            "oa_works_count": 2,
+            "cited_by_count": 189
+          },
+          {
+            "year": 2018,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 187
+          },
+          {
+            "year": 2019,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 205
+          },
+          {
+            "year": 2020,
+            "works_count": 4,
+            "oa_works_count": 0,
+            "cited_by_count": 259
+          },
+          {
+            "year": 2021,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 302
+          },
+          {
+            "year": 2022,
+            "works_count": 9,
+            "oa_works_count": 1,
+            "cited_by_count": 299
+          },
+          {
+            "year": 2023,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 302
+          },
+          {
+            "year": 2024,
+            "works_count": 5,
+            "oa_works_count": 0,
+            "cited_by_count": 359
+          },
+          {
+            "year": 2025,
+            "works_count": 6,
+            "oa_works_count": 0,
+            "cited_by_count": 465
+          }
+        ]
+      }
+    },
+    {
+      "name": "J. Q. Wang",
+      "localPapers": 5,
+      "firstCount": 5,
+      "corrCount": 2,
+      "role": "both",
+      "degree": 13,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 7,
+        "热力学与玻璃形成能力（GFA）": 1
+      },
+      "domainCount": 2,
+      "minYear": 2009,
+      "maxYear": 2015,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5115601317",
+        "openalex_url": "https://openalex.org/A5115601317",
+        "display_name": "Junqiang Wang",
+        "orcid": "https://orcid.org/0000-0002-8066-6237",
+        "works_count": 367,
+        "cited_by_count": 9823,
+        "h_index": 51,
+        "i10_index": 207,
+        "mean_citedness_2yr": 6.71,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Phase-change materials and chalcogenides",
+          "Magnetic Properties and Applications"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 10,
+            "oa_works_count": 2,
+            "cited_by_count": 62
+          },
+          {
+            "year": 2013,
+            "works_count": 6,
+            "oa_works_count": 1,
+            "cited_by_count": 143
+          },
+          {
+            "year": 2014,
+            "works_count": 8,
+            "oa_works_count": 3,
+            "cited_by_count": 122
+          },
+          {
+            "year": 2015,
+            "works_count": 11,
+            "oa_works_count": 2,
+            "cited_by_count": 157
+          },
+          {
+            "year": 2016,
+            "works_count": 16,
+            "oa_works_count": 5,
+            "cited_by_count": 245
+          },
+          {
+            "year": 2017,
+            "works_count": 28,
+            "oa_works_count": 7,
+            "cited_by_count": 368
+          },
+          {
+            "year": 2018,
+            "works_count": 18,
+            "oa_works_count": 2,
+            "cited_by_count": 355
+          },
+          {
+            "year": 2019,
+            "works_count": 18,
+            "oa_works_count": 4,
+            "cited_by_count": 475
+          },
+          {
+            "year": 2020,
+            "works_count": 21,
+            "oa_works_count": 5,
+            "cited_by_count": 523
+          },
+          {
+            "year": 2021,
+            "works_count": 31,
+            "oa_works_count": 6,
+            "cited_by_count": 695
+          },
+          {
+            "year": 2022,
+            "works_count": 37,
+            "oa_works_count": 21,
+            "cited_by_count": 907
+          },
+          {
+            "year": 2023,
+            "works_count": 34,
+            "oa_works_count": 14,
+            "cited_by_count": 1019
+          },
+          {
+            "year": 2024,
+            "works_count": 36,
+            "oa_works_count": 18,
+            "cited_by_count": 1340
+          },
+          {
+            "year": 2025,
+            "works_count": 47,
+            "oa_works_count": 19,
+            "cited_by_count": 1663
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tao Zhang",
+      "localPapers": 5,
+      "firstCount": 3,
+      "corrCount": 2,
+      "role": "both",
+      "degree": 12,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 3,
+        "大块金属玻璃成分与制备": 5,
+        "力学行为与剪切带机制": 1
+      },
+      "domainCount": 3,
+      "minYear": 1991,
+      "maxYear": 2013,
+      "institution": "University of Science and Technology of China",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5100375748",
+        "openalex_url": "https://openalex.org/A5100375748",
+        "display_name": "Tao Zhang",
+        "orcid": "https://orcid.org/0000-0001-9470-7215",
+        "works_count": 921,
+        "cited_by_count": 93606,
+        "h_index": 138,
+        "i10_index": 673,
+        "mean_citedness_2yr": 12.79,
+        "institution": "University of Science and Technology of China",
+        "country_code": "CN",
+        "top_topics": [
+          "Catalytic Processes in Materials Science",
+          "Catalysts for Methane Reforming",
+          "Catalysis for Biomass Conversion",
+          "Nanomaterials for catalytic reactions",
+          "Catalysis and Oxidation Reactions"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 38,
+            "oa_works_count": 1,
+            "cited_by_count": 780
+          },
+          {
+            "year": 2013,
+            "works_count": 34,
+            "oa_works_count": 4,
+            "cited_by_count": 1136
+          },
+          {
+            "year": 2014,
+            "works_count": 40,
+            "oa_works_count": 3,
+            "cited_by_count": 1490
+          },
+          {
+            "year": 2015,
+            "works_count": 42,
+            "oa_works_count": 7,
+            "cited_by_count": 1782
+          },
+          {
+            "year": 2016,
+            "works_count": 57,
+            "oa_works_count": 7,
+            "cited_by_count": 2317
+          },
+          {
+            "year": 2017,
+            "works_count": 70,
+            "oa_works_count": 13,
+            "cited_by_count": 3240
+          },
+          {
+            "year": 2018,
+            "works_count": 53,
+            "oa_works_count": 10,
+            "cited_by_count": 4399
+          },
+          {
+            "year": 2019,
+            "works_count": 57,
+            "oa_works_count": 21,
+            "cited_by_count": 5601
+          },
+          {
+            "year": 2020,
+            "works_count": 55,
+            "oa_works_count": 13,
+            "cited_by_count": 7881
+          },
+          {
+            "year": 2021,
+            "works_count": 43,
+            "oa_works_count": 14,
+            "cited_by_count": 8723
+          },
+          {
+            "year": 2022,
+            "works_count": 50,
+            "oa_works_count": 14,
+            "cited_by_count": 10364
+          },
+          {
+            "year": 2023,
+            "works_count": 52,
+            "oa_works_count": 20,
+            "cited_by_count": 10197
+          },
+          {
+            "year": 2024,
+            "works_count": 58,
+            "oa_works_count": 22,
+            "cited_by_count": 11300
+          },
+          {
+            "year": 2025,
+            "works_count": 57,
+            "oa_works_count": 13,
+            "cited_by_count": 11140
+          }
+        ]
+      }
+    },
+    {
+      "name": "M. X. Pan",
+      "localPapers": 2,
+      "firstCount": 0,
+      "corrCount": 2,
+      "role": "corr",
+      "degree": 18,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 1,
+        "非晶物理与弛豫动力学": 1
+      },
+      "domainCount": 2,
+      "minYear": 2016,
+      "maxYear": 2017,
+      "institution": "Chinese Academy of Sciences",
+      "countryCode": "CN",
+      "openalex": {
+        "openalex_id": "A5020241021",
+        "openalex_url": "https://openalex.org/A5020241021",
+        "display_name": "M. X. Pan",
+        "orcid": "https://orcid.org/0000-0002-8204-9312",
+        "works_count": 129,
+        "cited_by_count": 5128,
+        "h_index": 38,
+        "i10_index": 94,
+        "mean_citedness_2yr": 1,
+        "institution": "Chinese Academy of Sciences",
+        "country_code": "CN",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Glass properties and applications",
+          "Material Dynamics and Properties",
+          "Phase-change materials and chalcogenides",
+          "Quasicrystal Structures and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 218
+          },
+          {
+            "year": 2013,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 232
+          },
+          {
+            "year": 2014,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 215
+          },
+          {
+            "year": 2015,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 202
+          },
+          {
+            "year": 2016,
+            "works_count": 7,
+            "oa_works_count": 2,
+            "cited_by_count": 223
+          },
+          {
+            "year": 2017,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 263
+          },
+          {
+            "year": 2018,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 229
+          },
+          {
+            "year": 2019,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 206
+          },
+          {
+            "year": 2020,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 183
+          },
+          {
+            "year": 2021,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 231
+          },
+          {
+            "year": 2022,
+            "works_count": 3,
+            "oa_works_count": 0,
+            "cited_by_count": 206
+          },
+          {
+            "year": 2023,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 161
+          },
+          {
+            "year": 2024,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 178
+          },
+          {
+            "year": 2025,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 211
+          }
+        ]
+      }
+    },
+    {
+      "name": "Peng Luo",
+      "localPapers": 6,
+      "firstCount": 5,
+      "corrCount": 1,
+      "role": "both",
+      "degree": 22,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 5,
+        "大块金属玻璃成分与制备": 1
+      },
+      "domainCount": 2,
+      "minYear": 2015,
+      "maxYear": 2020,
+      "institution": "Harvard University",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5050960828",
+        "openalex_url": "https://openalex.org/A5050960828",
+        "display_name": "Peng Luo",
+        "orcid": "https://orcid.org/0000-0002-8215-2045",
+        "works_count": 553,
+        "cited_by_count": 16727,
+        "h_index": 59,
+        "i10_index": 246,
+        "mean_citedness_2yr": 16.2,
+        "institution": "Harvard University",
+        "country_code": "US",
+        "top_topics": [
+          "Cancer Immunotherapy and Biomarkers",
+          "Ferroptosis and cancer prognosis",
+          "Lung Cancer Research Studies",
+          "Lung Cancer Treatments and Mutations",
+          "Cancer-related molecular mechanisms research"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 17
+          },
+          {
+            "year": 2013,
+            "works_count": 2,
+            "oa_works_count": 2,
+            "cited_by_count": 14
+          },
+          {
+            "year": 2014,
+            "works_count": 4,
+            "oa_works_count": 4,
+            "cited_by_count": 24
+          },
+          {
+            "year": 2015,
+            "works_count": 8,
+            "oa_works_count": 8,
+            "cited_by_count": 32
+          },
+          {
+            "year": 2016,
+            "works_count": 13,
+            "oa_works_count": 4,
+            "cited_by_count": 56
+          },
+          {
+            "year": 2017,
+            "works_count": 10,
+            "oa_works_count": 7,
+            "cited_by_count": 92
+          },
+          {
+            "year": 2018,
+            "works_count": 14,
+            "oa_works_count": 11,
+            "cited_by_count": 113
+          },
+          {
+            "year": 2019,
+            "works_count": 26,
+            "oa_works_count": 17,
+            "cited_by_count": 279
+          },
+          {
+            "year": 2020,
+            "works_count": 27,
+            "oa_works_count": 19,
+            "cited_by_count": 301
+          },
+          {
+            "year": 2021,
+            "works_count": 39,
+            "oa_works_count": 35,
+            "cited_by_count": 437
+          },
+          {
+            "year": 2022,
+            "works_count": 76,
+            "oa_works_count": 66,
+            "cited_by_count": 701
+          },
+          {
+            "year": 2023,
+            "works_count": 71,
+            "oa_works_count": 56,
+            "cited_by_count": 978
+          },
+          {
+            "year": 2024,
+            "works_count": 91,
+            "oa_works_count": 68,
+            "cited_by_count": 2041
+          },
+          {
+            "year": 2025,
+            "works_count": 111,
+            "oa_works_count": 91,
+            "cited_by_count": 4410
+          }
+        ]
+      }
+    },
+    {
+      "name": "Isabella Gallino",
+      "localPapers": 5,
+      "firstCount": 2,
+      "corrCount": 4,
+      "role": "both",
+      "degree": 24,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 5,
+        "大块金属玻璃成分与制备": 5,
+        "热力学与玻璃形成能力（GFA）": 4
+      },
+      "domainCount": 3,
+      "minYear": 2006,
+      "maxYear": 2023,
+      "institution": "Technische Universität Berlin",
+      "countryCode": "DE",
+      "openalex": {
+        "openalex_id": "A5012272096",
+        "openalex_url": "https://openalex.org/A5012272096",
+        "display_name": "Isabella Gallino",
+        "orcid": "https://orcid.org/0000-0002-7261-1295",
+        "works_count": 131,
+        "cited_by_count": 2947,
+        "h_index": 32,
+        "i10_index": 57,
+        "mean_citedness_2yr": 2.34,
+        "institution": "Technische Universität Berlin",
+        "country_code": "DE",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Additive Manufacturing Materials and Processes",
+          "Phase-change materials and chalcogenides"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 30
+          },
+          {
+            "year": 2013,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 64
+          },
+          {
+            "year": 2014,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 57
+          },
+          {
+            "year": 2015,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 66
+          },
+          {
+            "year": 2016,
+            "works_count": 3,
+            "oa_works_count": 0,
+            "cited_by_count": 70
+          },
+          {
+            "year": 2017,
+            "works_count": 9,
+            "oa_works_count": 9,
+            "cited_by_count": 190
+          },
+          {
+            "year": 2018,
+            "works_count": 5,
+            "oa_works_count": 5,
+            "cited_by_count": 146
+          },
+          {
+            "year": 2019,
+            "works_count": 0,
+            "oa_works_count": 0,
+            "cited_by_count": 148
+          },
+          {
+            "year": 2020,
+            "works_count": 5,
+            "oa_works_count": 5,
+            "cited_by_count": 209
+          },
+          {
+            "year": 2021,
+            "works_count": 9,
+            "oa_works_count": 9,
+            "cited_by_count": 209
+          },
+          {
+            "year": 2022,
+            "works_count": 8,
+            "oa_works_count": 6,
+            "cited_by_count": 207
+          },
+          {
+            "year": 2023,
+            "works_count": 5,
+            "oa_works_count": 4,
+            "cited_by_count": 230
+          },
+          {
+            "year": 2024,
+            "works_count": 27,
+            "oa_works_count": 13,
+            "cited_by_count": 393
+          },
+          {
+            "year": 2025,
+            "works_count": 12,
+            "oa_works_count": 10,
+            "cited_by_count": 385
+          }
+        ]
+      }
+    },
+    {
+      "name": "Morten M. Smedskjær",
+      "localPapers": 5,
+      "firstCount": 4,
+      "corrCount": 1,
+      "role": "both",
+      "degree": 24,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 4,
+        "力学行为与剪切带机制": 1
+      },
+      "domainCount": 2,
+      "minYear": 2010,
+      "maxYear": 2016,
+      "institution": "Aalborg University",
+      "countryCode": "DK",
+      "openalex": {
+        "openalex_id": "A5022182707",
+        "openalex_url": "https://openalex.org/A5022182707",
+        "display_name": "Morten M. Smedskjær",
+        "orcid": "https://orcid.org/0000-0003-0476-2021",
+        "works_count": 592,
+        "cited_by_count": 11508,
+        "h_index": 57,
+        "i10_index": 233,
+        "mean_citedness_2yr": 3.87,
+        "institution": "Aalborg University",
+        "country_code": "DK",
+        "top_topics": [
+          "Glass properties and applications",
+          "Material Dynamics and Properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "Phase-change materials and chalcogenides",
+          "Machine Learning in Materials Science"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 23,
+            "oa_works_count": 3,
+            "cited_by_count": 105
+          },
+          {
+            "year": 2013,
+            "works_count": 19,
+            "oa_works_count": 1,
+            "cited_by_count": 146
+          },
+          {
+            "year": 2014,
+            "works_count": 25,
+            "oa_works_count": 6,
+            "cited_by_count": 245
+          },
+          {
+            "year": 2015,
+            "works_count": 20,
+            "oa_works_count": 6,
+            "cited_by_count": 238
+          },
+          {
+            "year": 2016,
+            "works_count": 28,
+            "oa_works_count": 10,
+            "cited_by_count": 378
+          },
+          {
+            "year": 2017,
+            "works_count": 47,
+            "oa_works_count": 23,
+            "cited_by_count": 437
+          },
+          {
+            "year": 2018,
+            "works_count": 45,
+            "oa_works_count": 17,
+            "cited_by_count": 570
+          },
+          {
+            "year": 2019,
+            "works_count": 37,
+            "oa_works_count": 15,
+            "cited_by_count": 694
+          },
+          {
+            "year": 2020,
+            "works_count": 24,
+            "oa_works_count": 16,
+            "cited_by_count": 705
+          },
+          {
+            "year": 2021,
+            "works_count": 39,
+            "oa_works_count": 22,
+            "cited_by_count": 942
+          },
+          {
+            "year": 2022,
+            "works_count": 41,
+            "oa_works_count": 19,
+            "cited_by_count": 1145
+          },
+          {
+            "year": 2023,
+            "works_count": 43,
+            "oa_works_count": 38,
+            "cited_by_count": 1083
+          },
+          {
+            "year": 2024,
+            "works_count": 50,
+            "oa_works_count": 38,
+            "cited_by_count": 1193
+          },
+          {
+            "year": 2025,
+            "works_count": 42,
+            "oa_works_count": 30,
+            "cited_by_count": 1478
+          }
+        ]
+      }
+    },
+    {
+      "name": "Golden Kumar",
+      "localPapers": 5,
+      "firstCount": 4,
+      "corrCount": 4,
+      "role": "both",
+      "degree": 23,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 6,
+        "力学行为与剪切带机制": 2
+      },
+      "domainCount": 2,
+      "minYear": 2009,
+      "maxYear": 2015,
+      "institution": "The University of Texas at Dallas",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5080343347",
+        "openalex_url": "https://openalex.org/A5080343347",
+        "display_name": "Golden Kumar",
+        "orcid": "https://orcid.org/0000-0001-5274-5715",
+        "works_count": 97,
+        "cited_by_count": 5090,
+        "h_index": 34,
+        "i10_index": 55,
+        "mean_citedness_2yr": 9,
+        "institution": "The University of Texas at Dallas",
+        "country_code": "US",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Microstructure and mechanical properties",
+          "Phase-change materials and chalcogenides",
+          "Additive Manufacturing Materials and Processes"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 4,
+            "oa_works_count": 2,
+            "cited_by_count": 179
+          },
+          {
+            "year": 2013,
+            "works_count": 9,
+            "oa_works_count": 3,
+            "cited_by_count": 282
+          },
+          {
+            "year": 2014,
+            "works_count": 2,
+            "oa_works_count": 0,
+            "cited_by_count": 272
+          },
+          {
+            "year": 2015,
+            "works_count": 4,
+            "oa_works_count": 1,
+            "cited_by_count": 403
+          },
+          {
+            "year": 2016,
+            "works_count": 3,
+            "oa_works_count": 2,
+            "cited_by_count": 291
+          },
+          {
+            "year": 2017,
+            "works_count": 5,
+            "oa_works_count": 1,
+            "cited_by_count": 360
+          },
+          {
+            "year": 2018,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 313
+          },
+          {
+            "year": 2019,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 341
+          },
+          {
+            "year": 2020,
+            "works_count": 6,
+            "oa_works_count": 5,
+            "cited_by_count": 320
+          },
+          {
+            "year": 2021,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 355
+          },
+          {
+            "year": 2022,
+            "works_count": 6,
+            "oa_works_count": 6,
+            "cited_by_count": 365
+          },
+          {
+            "year": 2023,
+            "works_count": 9,
+            "oa_works_count": 7,
+            "cited_by_count": 296
+          },
+          {
+            "year": 2024,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 315
+          },
+          {
+            "year": 2025,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 302
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ankit Agrawal",
+      "localPapers": 3,
+      "firstCount": 1,
+      "corrCount": 3,
+      "role": "both",
+      "degree": 13,
+      "primaryDomain": "AI4Science",
+      "domainCounts": {
+        "AI4Science": 3,
+        "大块金属玻璃成分与制备": 1
+      },
+      "domainCount": 2,
+      "minYear": 2018,
+      "maxYear": 2023,
+      "institution": "Northwestern University",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5004659592",
+        "openalex_url": "https://openalex.org/A5004659592",
+        "display_name": "Ankit Agrawal",
+        "orcid": "https://orcid.org/0000-0002-5519-0302",
+        "works_count": 400,
+        "cited_by_count": 17885,
+        "h_index": 51,
+        "i10_index": 162,
+        "mean_citedness_2yr": 4.06,
+        "institution": "Northwestern University",
+        "country_code": "US",
+        "top_topics": [
+          "Machine Learning in Materials Science",
+          "Parallel Computing and Optimization Techniques",
+          "Computational Drug Discovery Methods",
+          "Algorithms and Data Compression",
+          "Genomics and Phylogenetic Studies"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 16,
+            "oa_works_count": 4,
+            "cited_by_count": 80
+          },
+          {
+            "year": 2013,
+            "works_count": 19,
+            "oa_works_count": 3,
+            "cited_by_count": 162
+          },
+          {
+            "year": 2014,
+            "works_count": 18,
+            "oa_works_count": 5,
+            "cited_by_count": 139
+          },
+          {
+            "year": 2015,
+            "works_count": 15,
+            "oa_works_count": 6,
+            "cited_by_count": 213
+          },
+          {
+            "year": 2016,
+            "works_count": 29,
+            "oa_works_count": 7,
+            "cited_by_count": 328
+          },
+          {
+            "year": 2017,
+            "works_count": 17,
+            "oa_works_count": 6,
+            "cited_by_count": 388
+          },
+          {
+            "year": 2018,
+            "works_count": 25,
+            "oa_works_count": 11,
+            "cited_by_count": 648
+          },
+          {
+            "year": 2019,
+            "works_count": 22,
+            "oa_works_count": 13,
+            "cited_by_count": 987
+          },
+          {
+            "year": 2020,
+            "works_count": 13,
+            "oa_works_count": 7,
+            "cited_by_count": 1394
+          },
+          {
+            "year": 2021,
+            "works_count": 13,
+            "oa_works_count": 11,
+            "cited_by_count": 1528
+          },
+          {
+            "year": 2022,
+            "works_count": 32,
+            "oa_works_count": 21,
+            "cited_by_count": 1778
+          },
+          {
+            "year": 2023,
+            "works_count": 37,
+            "oa_works_count": 25,
+            "cited_by_count": 1916
+          },
+          {
+            "year": 2024,
+            "works_count": 40,
+            "oa_works_count": 25,
+            "cited_by_count": 2266
+          },
+          {
+            "year": 2025,
+            "works_count": 42,
+            "oa_works_count": 21,
+            "cited_by_count": 2683
+          }
+        ]
+      }
+    },
+    {
+      "name": "Zach Evenson",
+      "localPapers": 7,
+      "firstCount": 7,
+      "corrCount": 6,
+      "role": "both",
+      "degree": 18,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 13,
+        "大块金属玻璃成分与制备": 11,
+        "热力学与玻璃形成能力（GFA）": 2
+      },
+      "domainCount": 3,
+      "minYear": 2010,
+      "maxYear": 2015,
+      "institution": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "countryCode": "DE",
+      "openalex": {
+        "openalex_id": "A5066316240",
+        "openalex_url": "https://openalex.org/A5066316240",
+        "display_name": "Zach Evenson",
+        "orcid": "https://orcid.org/0000-0003-4309-3983",
+        "works_count": 57,
+        "cited_by_count": 1831,
+        "h_index": 23,
+        "i10_index": 32,
+        "mean_citedness_2yr": 2.6,
+        "institution": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+        "country_code": "DE",
+        "top_topics": [
+          "Metallic Glasses and Amorphous Alloys",
+          "Material Dynamics and Properties",
+          "Glass properties and applications",
+          "Thermodynamic and Structural Properties of Metals and Alloys",
+          "Phase-change materials and chalcogenides"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 15
+          },
+          {
+            "year": 2013,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 28
+          },
+          {
+            "year": 2014,
+            "works_count": 3,
+            "oa_works_count": 2,
+            "cited_by_count": 32
+          },
+          {
+            "year": 2015,
+            "works_count": 6,
+            "oa_works_count": 2,
+            "cited_by_count": 46
+          },
+          {
+            "year": 2016,
+            "works_count": 9,
+            "oa_works_count": 3,
+            "cited_by_count": 59
+          },
+          {
+            "year": 2017,
+            "works_count": 11,
+            "oa_works_count": 5,
+            "cited_by_count": 155
+          },
+          {
+            "year": 2018,
+            "works_count": 6,
+            "oa_works_count": 3,
+            "cited_by_count": 133
+          },
+          {
+            "year": 2019,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 150
+          },
+          {
+            "year": 2020,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 177
+          },
+          {
+            "year": 2021,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 183
+          },
+          {
+            "year": 2022,
+            "works_count": 2,
+            "oa_works_count": 1,
+            "cited_by_count": 134
+          },
+          {
+            "year": 2023,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 146
+          },
+          {
+            "year": 2024,
+            "works_count": 1,
+            "oa_works_count": 1,
+            "cited_by_count": 193
+          },
+          {
+            "year": 2025,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 164
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ludovic Berthier",
+      "localPapers": 3,
+      "firstCount": 3,
+      "corrCount": 1,
+      "role": "both",
+      "degree": 11,
+      "primaryDomain": "非晶物理与弛豫动力学",
+      "domainCounts": {
+        "非晶物理与弛豫动力学": 3,
+        "大块金属玻璃成分与制备": 1
+      },
+      "domainCount": 2,
+      "minYear": 2005,
+      "maxYear": 2015,
+      "institution": "Centre National de la Recherche Scientifique",
+      "countryCode": "FR",
+      "openalex": {
+        "openalex_id": "A5036561939",
+        "openalex_url": "https://openalex.org/A5036561939",
+        "display_name": "Ludovic Berthier",
+        "orcid": "https://orcid.org/0000-0003-2059-702X",
+        "works_count": 366,
+        "cited_by_count": 25155,
+        "h_index": 83,
+        "i10_index": 215,
+        "mean_citedness_2yr": 7.97,
+        "institution": "Centre National de la Recherche Scientifique",
+        "country_code": "FR",
+        "top_topics": [
+          "Material Dynamics and Properties",
+          "Theoretical and Computational Physics",
+          "Glass properties and applications",
+          "Metallic Glasses and Amorphous Alloys",
+          "Rheology and Fluid Dynamics Studies"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 12,
+            "oa_works_count": 8,
+            "cited_by_count": 694
+          },
+          {
+            "year": 2013,
+            "works_count": 11,
+            "oa_works_count": 6,
+            "cited_by_count": 810
+          },
+          {
+            "year": 2014,
+            "works_count": 15,
+            "oa_works_count": 7,
+            "cited_by_count": 888
+          },
+          {
+            "year": 2015,
+            "works_count": 19,
+            "oa_works_count": 11,
+            "cited_by_count": 975
+          },
+          {
+            "year": 2016,
+            "works_count": 18,
+            "oa_works_count": 12,
+            "cited_by_count": 1170
+          },
+          {
+            "year": 2017,
+            "works_count": 21,
+            "oa_works_count": 13,
+            "cited_by_count": 1181
+          },
+          {
+            "year": 2018,
+            "works_count": 15,
+            "oa_works_count": 7,
+            "cited_by_count": 1120
+          },
+          {
+            "year": 2019,
+            "works_count": 26,
+            "oa_works_count": 22,
+            "cited_by_count": 1642
+          },
+          {
+            "year": 2020,
+            "works_count": 20,
+            "oa_works_count": 17,
+            "cited_by_count": 1511
+          },
+          {
+            "year": 2021,
+            "works_count": 9,
+            "oa_works_count": 5,
+            "cited_by_count": 1685
+          },
+          {
+            "year": 2022,
+            "works_count": 15,
+            "oa_works_count": 12,
+            "cited_by_count": 1762
+          },
+          {
+            "year": 2023,
+            "works_count": 12,
+            "oa_works_count": 12,
+            "cited_by_count": 1554
+          },
+          {
+            "year": 2024,
+            "works_count": 17,
+            "oa_works_count": 15,
+            "cited_by_count": 1808
+          },
+          {
+            "year": 2025,
+            "works_count": 9,
+            "oa_works_count": 9,
+            "cited_by_count": 1810
+          }
+        ]
+      }
+    },
+    {
+      "name": "Daniel B. Miracle",
+      "localPapers": 7,
+      "firstCount": 7,
+      "corrCount": 4,
+      "role": "both",
+      "degree": 16,
+      "primaryDomain": "大块金属玻璃成分与制备",
+      "domainCounts": {
+        "大块金属玻璃成分与制备": 7,
+        "热力学与玻璃形成能力（GFA）": 5,
+        "力学行为与剪切带机制": 1,
+        "非晶物理与弛豫动力学": 2
+      },
+      "domainCount": 4,
+      "minYear": 2004,
+      "maxYear": 2016,
+      "institution": "United States Air Force Research Laboratory",
+      "countryCode": "US",
+      "openalex": {
+        "openalex_id": "A5046139283",
+        "openalex_url": "https://openalex.org/A5046139283",
+        "display_name": "Daniel B. Miracle",
+        "orcid": "https://orcid.org/0000-0002-7473-0351",
+        "works_count": 313,
+        "cited_by_count": 50345,
+        "h_index": 82,
+        "i10_index": 216,
+        "mean_citedness_2yr": 16.33,
+        "institution": "United States Air Force Research Laboratory",
+        "country_code": "US",
+        "top_topics": [
+          "Intermetallics and Advanced Alloy Properties",
+          "Metallic Glasses and Amorphous Alloys",
+          "High Entropy Alloys Studies",
+          "Aluminum Alloys Composites Properties",
+          "Titanium Alloys Microstructure and Properties"
+        ],
+        "counts_by_year": [
+          {
+            "year": 2012,
+            "works_count": 11,
+            "oa_works_count": 1,
+            "cited_by_count": 794
+          },
+          {
+            "year": 2013,
+            "works_count": 6,
+            "oa_works_count": 2,
+            "cited_by_count": 879
+          },
+          {
+            "year": 2014,
+            "works_count": 3,
+            "oa_works_count": 1,
+            "cited_by_count": 988
+          },
+          {
+            "year": 2015,
+            "works_count": 8,
+            "oa_works_count": 4,
+            "cited_by_count": 1163
+          },
+          {
+            "year": 2016,
+            "works_count": 5,
+            "oa_works_count": 2,
+            "cited_by_count": 1393
+          },
+          {
+            "year": 2017,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 1699
+          },
+          {
+            "year": 2018,
+            "works_count": 10,
+            "oa_works_count": 6,
+            "cited_by_count": 2264
+          },
+          {
+            "year": 2019,
+            "works_count": 4,
+            "oa_works_count": 3,
+            "cited_by_count": 2732
+          },
+          {
+            "year": 2020,
+            "works_count": 8,
+            "oa_works_count": 7,
+            "cited_by_count": 3443
+          },
+          {
+            "year": 2021,
+            "works_count": 9,
+            "oa_works_count": 7,
+            "cited_by_count": 3951
+          },
+          {
+            "year": 2022,
+            "works_count": 1,
+            "oa_works_count": 0,
+            "cited_by_count": 4451
+          },
+          {
+            "year": 2023,
+            "works_count": 4,
+            "oa_works_count": 4,
+            "cited_by_count": 4539
+          },
+          {
+            "year": 2024,
+            "works_count": 8,
+            "oa_works_count": 4,
+            "cited_by_count": 5346
+          },
+          {
+            "year": 2025,
+            "works_count": 7,
+            "oa_works_count": 1,
+            "cited_by_count": 5579
+          }
+        ]
+      }
+    }
+  ]
+}
