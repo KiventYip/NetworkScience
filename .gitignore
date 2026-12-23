@@ -14,6 +14,7 @@ fetch_targeted_scholars.ps1
 fetch_4_overseas.ps1
 build_html.ps1
 build_5scholars_html.ps1
+build_4000_html.ps1
 build_merged_network.ps1
 clean_and_rebuild.ps1
 disambiguate_authors.ps1
